@@ -6,7 +6,7 @@ This folder generates forensic contexts for physical entities extracted from the
 
 Defines the forensic taxonomy, entity prompt, response schema, and content checks.
 
-- **Input:** An entity, with optional sense and event context.
+- **Input:** An entity.
 - **Generation:** Requests up to two forensic contexts.
 - **Relations:** `IsA`, `UsedFor`, `AtLocation`, `MadeOf`, `PartOf`, `HasProperty`, and `HasA`.
 - **Validation:** Parses contexts into Pydantic objects and reports content problems separately.

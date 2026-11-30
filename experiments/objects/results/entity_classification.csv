@@ -133,8 +133,8 @@ access,5,5,1,PersonX allows PersonY access | PersonX denies PersonY access | Per
 bag,5,5,1,PersonX drops PersonY's bag | PersonX drops the bag | PersonX drops PersonY's bags,"drop:3,grab:1,open:1",f_atomic_event,9,noun.artifact,0.44,yes, reason: noun.artifact
 boss,5,5,1,PersonX gets a new boss | PersonX gets a call from PersonX's boss | PersonX gets a call from PersonY's boss,"get:4,sue:1",f_atomic_event,6,noun.person,0.17,no,"reason: noun.person, no physical share"
 bread,5,5,1,PersonX buys a loaf of bread | PersonX buys some bread | PersonX buys bread,"buy:3,give:1,save:1",f_atomic_event,2,noun.food,0.5,yes, reason: noun.food
-cell_phone,5,5,2,PersonX buys a new cell phone | PersonX drops PersonY's cell phone | PersonX drops PersonX's cell phone,"drop:2,buy:1,get:1",f_atomic_event,0,,,maybe,assente in WordNet
-clothe,5,5,1,PersonX buys PersonX's clothes | PersonX buys some new clothes | PersonX buys clothes,"buy:4,take:1",f_atomic_event,0,,,maybe,assente in WordNet
+cell_phone,5,5,2,PersonX buys a new cell phone | PersonX drops PersonY's cell phone | PersonX drops PersonX's cell phone,"drop:2,buy:1,get:1",f_atomic_event,0,,,maybe,not found in WordNet
+clothe,5,5,1,PersonX buys PersonX's clothes | PersonX buys some new clothes | PersonX buys clothes,"buy:4,take:1",f_atomic_event,0,,,maybe,not found in WordNet
 computer,5,5,1,PersonX buys a computer | PersonX buys a new computer | PersonX buys the computer,"buy:3,get:2",f_atomic_event,2,noun.artifact,0.5,yes, reason: noun.artifact
 damage,5,5,1,PersonX assesses the damage | PersonX causes PersonY damage | PersonX protects the ___ from damage,"protect:2,assess:1,cause:1",f_atomic_event,5,noun.event,0.0,no,"reason: noun.event, no physical share"
 divorce,5,5,1,PersonX files for a divorce | PersonX files for divorce ___ | PersonX files for divorce,"get:2,file:1",f_atomic_event,1,noun.act,0.0,no,"reason: noun.act, no physical share"
@@ -178,7 +178,7 @@ contest,4,4,1,PersonX enters ___ into a contest | PersonX enters ___ eating cont
 court,4,4,1,PersonX has to go to court | PersonX refers the ___ to the court | PersonX takes PersonY to court,"take:2,go:1,refer:1",f_atomic_event,11,noun.group,0.55,maybe,"reason: noun.group, physical share: 0.55"
 degree,4,4,1,PersonX gets a degree | PersonX gets PersonX's degree | PersonX takes PersonY degree,"get:2,take:2",f_atomic_event,7,noun.attribute,0.0,no,"reason: noun.attribute, no physical share"
 direction,4,4,1,PersonX follows the directions | PersonX gives PersonY direction | PersonX gives PersonY directions,"give:3,follow:1",f_atomic_event,9,noun.location,0.0,no,"reason: noun.location, no physical share"
-dog_park,4,4,2,PersonX takes PersonX's dog to the dog park | PersonX takes ___ to a dog park | PersonX takes PersonY's dog to the dog park,take:4,f_atomic_event,0,,,maybe,assente in WordNet
+dog_park,4,4,2,PersonX takes PersonX's dog to the dog park | PersonX takes ___ to a dog park | PersonX takes PersonY's dog to the dog park,take:4,f_atomic_event,0,,,maybe,not found in WordNet
 education,4,4,1,PersonX gets PersonY education | PersonX gives PersonY education | PersonX gives PersonY a education,"give:2,get:1,obtain:1",f_atomic_event,6,noun.act,0.0,no,"reason: noun.act, no physical share"
 end,4,4,1,PersonX burns the candle at both ends | PersonX burns PersonX's candle at both ends | PersonX burns the ___ at both ends,"burn:3,take:1",f_atomic_event,14,noun.location,0.07,no,"reason: noun.location, no physical share"
 enemy,4,4,1,PersonX attacks the enemy 's ___ | PersonX breaks the enemy 's ___ | PersonX destroys the enemy 's ___,"attack:1,break:1,destroy:1",f_atomic_event,4,noun.group,0.0,maybe,"reason: noun.group, physical share: 0.00"
@@ -193,7 +193,7 @@ horse,4,4,1,PersonX beats a dead horse | PersonX closes the stable door after th
 kiss,4,4,1,PersonX breaks PersonY's kiss | PersonX gets PersonX's first kiss | PersonX gives PersonY a kiss,"give:2,break:1,get:1",f_atomic_event,4,noun.act,0.5,maybe,"reason: noun.act, physical share: 0.50"
 kitten,4,4,1,PersonX gets a new kitten | PersonX gets a kitten | PersonX gives the kitten,"get:2,give:2",f_atomic_event,1,noun.animal,0.0,no,"reason: noun.animal, no physical share"
 license,4,4,1,PersonX gets PersonX's pilot 's license | PersonX gets PersonY's license | PersonX gets PersonY's driver 's license,get:4,f_atomic_event,4,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
-lottery_ticket,4,4,2,PersonX buys a lottery ticket | PersonX buys a scratch lottery ticket | PersonX buys lottery tickets,buy:4,f_atomic_event,0,,,maybe,assente in WordNet
+lottery_ticket,4,4,2,PersonX buys a lottery ticket | PersonX buys a scratch lottery ticket | PersonX buys lottery tickets,buy:4,f_atomic_event,0,,,maybe,not found in WordNet
 message,4,4,1,PersonX gets a message | PersonX gets the message across | PersonX gives PersonY a message,"get:2,give:2",f_atomic_event,2,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 minute,4,4,1,PersonX gives PersonY a minute | PersonX takes ___ 20 minutes | PersonX takes a few minutes,"take:3,give:1",f_atomic_event,6,noun.time,0.0,no,"reason: noun.time, no physical share"
 murder,4,4,1,PersonX gets away with murder | PersonX murders PersonY's wife | PersonX screams blue murder,"scream:2,get:1",f_atomic_event,1,noun.act,0.0,no,"reason: noun.act, no physical share"
@@ -255,7 +255,7 @@ deer,3,3,1,PersonX hits a deer | PersonX hits the deer | PersonX shoots a deer,"
 discount,3,3,1,PersonX gets a discount | PersonX gives ___ a discount | PersonX gives PersonY a discount,"give:2,get:1",f_atomic_event,4,noun.act,0.0,no,"reason: noun.act, no physical share"
 floor,3,3,1,PersonX drops ___ on the floor | PersonX drops it on the floor | PersonX hits the floor,"drop:2,hit:1",f_atomic_event,10,noun.artifact,0.7,yes, reason: noun.artifact
 gas,3,3,1,PersonX buys gas | PersonX gets gas | PersonX hits the gas,"buy:1,get:1,hit:1",f_atomic_event,6,noun.state,0.67,maybe,"reason: noun.state, physical share: 0.67"
-gift_card,3,3,2,PersonX buys a gift card | PersonX gives ___ a gift card | PersonX gives PersonY a gift card,"give:2,buy:1",f_atomic_event,0,,,maybe,assente in WordNet
+gift_card,3,3,2,PersonX buys a gift card | PersonX gives ___ a gift card | PersonX gives PersonY a gift card,"give:2,buy:1",f_atomic_event,0,,,maybe,not found in WordNet
 grocery_store,3,3,2,PersonX buys ___ from the grocery store | PersonX buys ___ at the grocery store | PersonX takes ___ to the grocery store,"buy:2,take:1",f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 guitar,3,3,1,PersonX buys a new guitar | PersonX buys a guitar | PersonX buys the guitar,buy:3,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 headache,3,3,1,PersonX gets headaches | PersonX gives PersonY a headache | PersonX gives ___ a headache,"give:2,get:1",f_atomic_event,2,noun.cognition,0.0,no,"reason: noun.cognition, no physical share"
@@ -276,7 +276,7 @@ mall,3,3,1,PersonX buys ___ at the mall | PersonX takes PersonY to the mall | Pe
 massage,3,3,1,PersonX gets a massage | PersonX gives PersonY a massage | PersonX gives ___ a massage,"give:2,get:1",f_atomic_event,1,noun.act,0.0,no,"reason: noun.act, no physical share"
 motorcycle,3,3,1,PersonX buys a motorcycle | PersonX buys a new motorcycle | PersonX sells PersonX's motorcycle,"buy:2,sell:1",f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 need,3,3,1,PersonX is in dire need of money | PersonX pays ___ to the needs | PersonX takes ___ of the needs,"pay:1,take:1",f_atomic_event,4,noun.state,0.25,no,"reason: noun.state, no physical share"
-nighter,3,3,1,PersonX decides to pull an all-nighter | PersonX pulls an all-nighter to study | PersonX pulls an all-nighter,pull:3,f_atomic_event,0,,,maybe,assente in WordNet
+nighter,3,3,1,PersonX decides to pull an all-nighter | PersonX pulls an all-nighter to study | PersonX pulls an all-nighter,pull:3,f_atomic_event,0,,,maybe,not found in WordNet
 note,3,3,1,PersonX gets a note | PersonX gives PersonY a note | PersonX hits the high notes,"get:1,give:1,hit:1",f_atomic_event,9,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 oven,3,3,1,PersonX opens the oven | PersonX pulls ___ out of the oven | PersonX takes ___ out of the oven,"open:1,pull:1,take:1",f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 party,3,3,1,PersonX buys ___ for the party | PersonX decides to throw a party | PersonX is throwing a party,"throw:2,buy:1",f_atomic_event,5,noun.group,0.0,maybe,"reason: noun.group, physical share: 0.00"
@@ -292,7 +292,7 @@ record,3,3,1,PersonX beats PersonY's personal record | PersonX beats PersonX's p
 respect,3,3,1,PersonX pays PersonY respects | PersonX pays PersonX's respects | PersonX pays PersonY's respects,pay:3,f_atomic_event,7,noun.cognition,0.0,no,"reason: noun.cognition, no physical share"
 result,3,3,1,PersonX gets ___ as a result | PersonX gets the results | PersonX takes ___ as a result,"get:2,take:1",f_atomic_event,4,noun.phenomenon,0.0,no,"reason: noun.phenomenon, no physical share"
 revenge,3,3,1,PersonX gets revenge | PersonX takes PersonY's revenge | PersonX takes PersonX's revenge,"take:2,get:1",f_atomic_event,1,noun.act,0.0,no,"reason: noun.act, no physical share"
-ride_home,3,3,2,PersonX gets a ride home | PersonX gives PersonY a ride home | PersonX gives ___ a ride home,"give:2,get:1",f_atomic_event,0,,,maybe,assente in WordNet
+ride_home,3,3,2,PersonX gets a ride home | PersonX gives PersonY a ride home | PersonX gives ___ a ride home,"give:2,get:1",f_atomic_event,0,,,maybe,not found in WordNet
 role,3,3,1,PersonX gets the role | PersonX gets the lead role | PersonX takes PersonY role,"get:2,take:1",f_atomic_event,4,noun.act,0.0,no,"reason: noun.act, no physical share"
 shape,3,3,1,PersonX gets in better shape | PersonX gets bent out of shape | PersonX wants to get in shape,get:3,f_atomic_event,8,noun.attribute,0.0,no,"reason: noun.attribute, no physical share"
 sign,3,3,1,PersonX gives PersonY sign | PersonX gives PersonY a sign | PersonX takes ___ as a sign,"give:2,take:1",f_atomic_event,11,noun.communication,0.09,maybe,"reason: noun.communication, physical share: 0.09"
@@ -310,7 +310,7 @@ team,3,3,1,PersonX cuts from the team | PersonX gets a team together | PersonX t
 throat,3,3,1,PersonX cuts PersonX's throat | PersonX cuts PersonY throat | PersonX cuts PersonY's throat,cut:3,f_atomic_event,4,noun.body,0.5,maybe,"reason: noun.body, physical share: 0.50"
 tip,3,3,1,PersonX gives PersonY some tips | PersonX gives PersonY tips | PersonX gives ___ tips,give:3,f_atomic_event,5,noun.location,0.0,no,"reason: noun.location, no physical share"
 towel,3,3,1,PersonX gets PersonY's towel | PersonX gets PersonX's towel | PersonX grabs a towel,"get:2,grab:1",f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
-track_team,3,3,2,PersonX makes the track team | PersonX is on the track team | PersonX joins the track team,"make:1,join:1",f_atomic_event,0,,,maybe,assente in WordNet
+track_team,3,3,2,PersonX makes the track team | PersonX is on the track team | PersonX joins the track team,"make:1,join:1",f_atomic_event,0,,,maybe,not found in WordNet
 treat,3,3,1,PersonX gets a treat | PersonX gives PersonY a treat | PersonX gives ___ a treat,"give:2,get:1",f_atomic_event,2,noun.food,0.5,yes, reason: noun.food
 treatment,3,3,1,PersonX gives PersonY treatment | PersonX gets treatment | PersonX gives the royal treatment,"give:2,get:1",f_atomic_event,4,noun.act,0.0,no,"reason: noun.act, no physical share"
 try,3,3,1,PersonX decides to give it a try | PersonX gives it a try | PersonX gives ___ a try,give:3,f_atomic_event,1,noun.act,0.0,no,"reason: noun.act, no physical share"
@@ -326,10 +326,10 @@ advance,2,2,1,PersonX buys ___ in advance | PersonX pays ___ in advance,"buy:1,p
 airport,2,2,1,PersonX takes PersonY to the airport | PersonX takes ___ to the airport,take:2,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 alarm,2,2,1,PersonX forgets to set PersonY's alarm | PersonX forgets to set PersonX's alarm,set:2,f_atomic_event,4,noun.feeling,0.5,maybe,"reason: noun.feeling, physical share: 0.50"
 alliance,2,2,1,PersonX enters into PersonY alliance | PersonX forges PersonY alliance,"enter:1,forge:1",f_atomic_event,5,noun.state,0.0,no,"reason: noun.state, no physical share"
-allnighter,2,2,1,PersonX decides to pull an allnighter | PersonX pulls an allnighter,pull:2,f_atomic_event,0,,,maybe,assente in WordNet
+allnighter,2,2,1,PersonX decides to pull an allnighter | PersonX pulls an allnighter,pull:2,f_atomic_event,0,,,maybe,not found in WordNet
 analysis,2,2,1,PersonX gives PersonY analysis | PersonX obtains ___ for analysis,"give:1,obtain:1",f_atomic_event,6,noun.act,0.0,no,"reason: noun.act, no physical share"
 anger,2,2,1,PersonX fires in anger | PersonX takes PersonY's anger,take:1,f_atomic_event,3,noun.feeling,0.0,no,"reason: noun.feeling, no physical share"
-animal_shelter,2,2,2,PersonX takes PersonY to the animal shelter | PersonX takes ___ to the animal shelter,take:2,f_atomic_event,0,,,maybe,assente in WordNet
+animal_shelter,2,2,2,PersonX takes PersonY to the animal shelter | PersonX takes ___ to the animal shelter,take:2,f_atomic_event,0,,,maybe,not found in WordNet
 apartment,2,2,1,PersonX gets PersonX's own apartment | PersonX gets an apartment,get:2,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 apple,2,2,1,PersonX buys an apple | PersonX buys apples,buy:2,f_atomic_event,2,noun.food,0.5,yes, reason: noun.food
 assault,2,2,1,PersonX carries the ___ by assault | PersonX makes PersonY assault,"carry:1,make:1",f_atomic_event,4,noun.act,0.0,no,"reason: noun.act, no physical share"
@@ -345,7 +345,7 @@ bottle,2,2,1,PersonX hits the bottle | PersonX opens a bottle of wine,"hit:1,ope
 breath,2,2,1,PersonX takes PersonY breath away | PersonX takes PersonY's breath away,take:2,f_atomic_event,5,noun.act,0.2,no,"reason: noun.act, no physical share"
 brick,2,2,1,PersonX drops a brick | PersonX hits the bricks,"drop:1,hit:1",f_atomic_event,2,noun.artifact,0.5,yes, reason: noun.artifact
 burger,2,2,1,PersonX buys a burger | PersonX gets a burger,"buy:1,get:1",f_atomic_event,2,noun.person,0.5,maybe,"reason: noun.person, physical share: 0.50"
-cable_bill,2,2,2,PersonX pays PersonY's cable bill | PersonX pays PersonX's cable bill,pay:2,f_atomic_event,0,,,maybe,assente in WordNet
+cable_bill,2,2,2,PersonX pays PersonY's cable bill | PersonX pays PersonX's cable bill,pay:2,f_atomic_event,0,,,maybe,not found in WordNet
 cake,2,2,1,PersonX buys a cake | PersonX cuts the cake,"buy:1,cut:1",f_atomic_event,3,noun.artifact,1.0,yes, reason: noun.artifact
 camel,2,2,1,PersonX breaks the camel 's back | PersonX breaks the camel 's ___,break:2,f_atomic_event,1,noun.animal,0.0,no,"reason: noun.animal, no physical share"
 can,2,2,1,PersonX kicks at the can | PersonX kicks the can down the road,kick:2,f_atomic_event,6,noun.artifact,0.5,yes, reason: noun.artifact
@@ -373,7 +373,7 @@ death,2,2,1,PersonX beats PersonY to death | PersonX gives PersonY death,"beat:1
 dentist,2,2,1,PersonX takes PersonY to the dentist | PersonX takes ___ to the dentist,take:2,f_atomic_event,1,noun.person,0.0,no,"reason: noun.person, no physical share"
 description,2,2,1,PersonX gives PersonY description | PersonX gives PersonY a description,give:2,f_atomic_event,3,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 devil,2,2,1,PersonX gives the devil his due | PersonX sells PersonX's ___ to the devil,"give:1,sell:1",f_atomic_event,5,noun.person,0.0,no,"reason: noun.person, no physical share"
-disney_world,2,2,2,PersonX takes PersonY to disney world | PersonX takes ___ to disney world,take:2,f_atomic_event,0,,,maybe,assente in WordNet
+disney_world,2,2,2,PersonX takes PersonY to disney world | PersonX takes ___ to disney world,take:2,f_atomic_event,0,,,maybe,not found in WordNet
 dollar,2,2,1,PersonX gives PersonY dollars | PersonX pays PersonY dollars,"give:1,pay:1",f_atomic_event,4,noun.quantity,0.0,no,"reason: noun.quantity, no physical share"
 doubt,2,2,1,PersonX gives PersonY the benefit of the doubt | PersonX gives ___ the benefit of the doubt,give:2,f_atomic_event,2,noun.cognition,0.0,no,"reason: noun.cognition, no physical share"
 drive,2,2,1,PersonX takes ___ for a drive | PersonX takes a drive,take:2,f_atomic_event,12,noun.act,0.33,maybe,"reason: noun.act, physical share: 0.33"
@@ -411,8 +411,8 @@ history,2,2,1,PersonX gives PersonY's history | PersonX gives PersonX's history,
 hold,2,2,1,PersonX gets a hold of PersonY | PersonX gets hold of PersonY,get:2,f_atomic_event,9,noun.act,0.44,maybe,"reason: noun.act, physical share: 0.44"
 homework,2,2,1,PersonX forgets PersonX's homework | PersonX forgets to do PersonX's homework,"forget:1,do:1",f_atomic_event,1,noun.act,0.0,no,"reason: noun.act, no physical share"
 identity,2,2,1,PersonX conceals PersonY's identity | PersonX conceals PersonX's identity,conceal:2,f_atomic_event,4,noun.attribute,0.0,no,"reason: noun.attribute, no physical share"
-ipad,2,2,1,PersonX gets a new ipad | PersonX gets an ipad,get:2,f_atomic_event,0,,,maybe,assente in WordNet
-iphone,2,2,1,PersonX buys a new iphone | PersonX gets a new iphone,"buy:1,get:1",f_atomic_event,0,,,maybe,assente in WordNet
+ipad,2,2,1,PersonX gets a new ipad | PersonX gets an ipad,get:2,f_atomic_event,0,,,maybe,not found in WordNet
+iphone,2,2,1,PersonX buys a new iphone | PersonX gets a new iphone,"buy:1,get:1",f_atomic_event,0,,,maybe,not found in WordNet
 jacket,2,2,1,PersonX buys a new jacket | PersonX buys the jacket,buy:2,f_atomic_event,5,noun.artifact,1.0,yes, reason: noun.artifact
 kick,2,2,1,PersonX gets a kick out of ___ | PersonX gives PersonY a kick,"get:1,give:1",f_atomic_event,6,noun.act,0.0,no,"reason: noun.act, no physical share"
 knowledge,2,2,1,PersonX gives PersonY a knowledge | PersonX gives PersonY knowledge,give:2,f_atomic_event,1,noun.Tops,0.0,no,"reason: noun.Tops, no physical share"
@@ -432,7 +432,7 @@ morning,2,2,1,PersonX gets ready in the morning | PersonX takes ___ in the morni
 neck,2,2,1,PersonX breaks PersonY neck | PersonX breaks PersonY's neck,break:2,f_atomic_event,5,noun.body,0.8,maybe,"reason: noun.body, physical share: 0.80"
 offer,2,2,1,PersonX takes PersonY up on the offer | PersonX takes ___ up on the offer,take:2,f_atomic_event,3,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 opening,2,2,1,PersonX finds PersonY opening | PersonX sees an opening,"find:1,see:1",f_atomic_event,13,noun.object,0.23,yes, reason: noun.object
-other,2,2,1,PersonX gets along with others | PersonX gives ___ to others,"get:1,give:1",f_atomic_event,0,,,maybe,assente in WordNet
+other,2,2,1,PersonX gets along with others | PersonX gives ___ to others,"get:1,give:1",f_atomic_event,0,,,maybe,not found in WordNet
 ovation,2,2,1,PersonX gets a standing ovation | PersonX gives ___ a standing ovation,"get:1,give:1",f_atomic_event,1,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 permission,2,2,1,PersonX gives PersonY's permission | PersonX gives PersonY permission,give:2,f_atomic_event,2,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 pound,2,2,1,PersonX takes PersonY to the pound | PersonX takes ___ to the pound,take:2,f_atomic_event,14,noun.quantity,0.07,no,"reason: noun.quantity, no physical share"
@@ -472,7 +472,7 @@ surprise,2,2,1,PersonX gets a surprise | PersonX takes PersonY by surprise,"get:
 swath,2,2,1,PersonX cuts a swath | PersonX cuts a wide swath,cut:2,f_atomic_event,2,noun.quantity,0.5,maybe,"reason: noun.quantity, physical share: 0.50"
 swing,2,2,1,PersonX swings open the ___ | PersonX swings open,open:2,f_atomic_event,9,noun.state,0.11,no,"reason: noun.state, no physical share"
 target,2,2,1,PersonX buys ___ at target | PersonX hits the target,"buy:1,hit:1",f_atomic_event,5,noun.communication,0.2,maybe,"reason: noun.communication, physical share: 0.20"
-thank,2,2,1,PersonX gives PersonY thanks | PersonX gives thanks to god,give:2,f_atomic_event,0,,,maybe,assente in WordNet
+thank,2,2,1,PersonX gives PersonY thanks | PersonX gives thanks to god,give:2,f_atomic_event,0,,,maybe,not found in WordNet
 threat,2,2,1,PersonX carries out PersonX's threat | PersonX poses PersonY threat,"carry:1,pose:1",f_atomic_event,4,noun.state,0.0,no,"reason: noun.state, no physical share"
 toddler,2,2,1,PersonX takes PersonX's toddler | PersonX takes PersonY's toddler,take:2,f_atomic_event,1,noun.person,0.0,no,"reason: noun.person, no physical share"
 tongue,2,2,1,PersonX burns PersonX's tongue | PersonX pushes PersonY's tongue,"burn:1,push:1",f_atomic_event,8,noun.body,0.5,maybe,"reason: noun.body, physical share: 0.50"
@@ -487,7 +487,7 @@ user,2,2,1,PersonX meets the user 's ___ | PersonX provides ___ to users,"meet:1
 vacation,2,2,1,PersonX takes ___ on a vacation | PersonX takes ___ on vacation,take:2,f_atomic_event,2,noun.time,0.0,no,"reason: noun.time, no physical share"
 vase,2,2,1,PersonX breaks PersonY's mother 's favorite vase | PersonX breaks PersonX's mother 's favorite vase,break:2,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 ware,2,2,1,PersonX sells PersonX's wares | PersonX sells PersonY's wares,sell:2,f_atomic_event,2,noun.artifact,1.0,yes, reason: noun.artifact
-water_bill,2,2,2,PersonX pays PersonX's water bill | PersonX pays PersonY's water bill,pay:2,f_atomic_event,0,,,maybe,assente in WordNet
+water_bill,2,2,2,PersonX pays PersonX's water bill | PersonX pays PersonY's water bill,pay:2,f_atomic_event,0,,,maybe,not found in WordNet
 world,2,2,1,PersonX gives ___ to the world | PersonX sets the world on fire,"give:1,set:1",f_atomic_event,8,noun.object,0.38,yes, reason: noun.object
 yesterday,2,2,1,PersonX buys ___ yesterday | PersonX gets ___ yesterday,"buy:1,get:1",f_atomic_event,2,noun.time,0.0,no,"reason: noun.time, no physical share"
 zoo,2,2,1,PersonX takes PersonY to the zoo | PersonX takes ___ to the zoo,take:2,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
@@ -499,22 +499,22 @@ action,1,1,1,PersonX takes PersonY action,take:1,f_atomic_event,10,noun.act,0.1,
 activity,1,1,1,PersonX takes ___ in activities,take:1,f_atomic_event,6,noun.act,0.0,no,"reason: noun.act, no physical share"
 address,1,1,1,PersonX gives PersonY address,give:1,f_atomic_event,8,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 adoption,1,1,1,PersonX gives ___ up for adoption,give:1,f_atomic_event,3,noun.act,0.0,no,"reason: noun.act, no physical share"
-afford,1,1,1,PersonX affords to buy one,,f_atomic_event,0,,,maybe,assente in WordNet
+afford,1,1,1,PersonX affords to buy one,,f_atomic_event,0,,,maybe,not found in WordNet
 agreement,1,1,1,PersonX enters into PersonY agreement,enter:1,f_atomic_event,6,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 aid,1,1,1,PersonX gives PersonY aid,give:1,f_atomic_event,4,noun.attribute,0.0,no,"reason: noun.attribute, no physical share"
 air_conditioner,1,1,2,PersonX buys an air conditioner,buy:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
-air_purifier,1,1,2,PersonX buys an air purifier,buy:1,f_atomic_event,0,,,maybe,assente in WordNet
+air_purifier,1,1,2,PersonX buys an air purifier,buy:1,f_atomic_event,0,,,maybe,not found in WordNet
 anchor,1,1,1,PersonX drops anchor,drop:1,f_atomic_event,3,noun.artifact,0.33,yes, reason: noun.artifact
 animal,1,1,1,PersonX kills PersonY animal,kill:1,f_atomic_event,1,noun.Tops,0.0,no,"reason: noun.Tops, no physical share"
-antsy,1,1,1,PersonX gets antsy,get:1,f_atomic_event,0,,,maybe,assente in WordNet
-app,1,1,1,PersonX downloads the app,download:1,f_atomic_event,0,,,maybe,assente in WordNet
+antsy,1,1,1,PersonX gets antsy,get:1,f_atomic_event,0,,,maybe,not found in WordNet
+app,1,1,1,PersonX downloads the app,download:1,f_atomic_event,0,,,maybe,not found in WordNet
 application,1,1,1,PersonX files PersonY application,file:1,f_atomic_event,7,noun.act,0.14,no,"reason: noun.act, no physical share"
 appointment,1,1,1,PersonX gets PersonY appointment,get:1,f_atomic_event,6,noun.act,0.17,no,"reason: noun.act, no physical share"
 approach,1,1,1,PersonX takes PersonY approach,take:1,f_atomic_event,9,noun.act,0.11,no,"reason: noun.act, no physical share"
 aquarium,1,1,1,PersonX takes ___ to the aquarium,take:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 arrest,1,1,1,PersonX makes PersonY arrest,make:1,f_atomic_event,2,noun.act,0.0,no,"reason: noun.act, no physical share"
 arse,1,1,1,PersonX gives a rats arse,give:1,f_atomic_event,2,noun.body,0.0,maybe,"reason: noun.body, physical share: 0.00"
-art_contest,1,1,2,PersonX enters an art contest,enter:1,f_atomic_event,0,,,maybe,assente in WordNet
+art_contest,1,1,2,PersonX enters an art contest,enter:1,f_atomic_event,0,,,maybe,not found in WordNet
 assistance,1,1,1,PersonX gives PersonY assistance,give:1,f_atomic_event,2,noun.act,0.0,no,"reason: noun.act, no physical share"
 assurance,1,1,1,PersonX gives PersonY assurance,give:1,f_atomic_event,4,noun.cognition,0.0,no,"reason: noun.cognition, no physical share"
 attitude,1,1,1,PersonX takes PersonY attitude,take:1,f_atomic_event,4,noun.cognition,0.0,no,"reason: noun.cognition, no physical share"
@@ -524,7 +524,7 @@ average,1,1,1,PersonX takes PersonY average,take:1,f_atomic_event,3,noun.cogniti
 award,1,1,1,PersonX gets an award,get:1,f_atomic_event,3,noun.act,0.0,no,"reason: noun.act, no physical share"
 backpack,1,1,1,PersonX grabs PersonY's backpack,grab:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 bacon,1,1,1,PersonX pulls PersonY's bacon out of the fire,pull:1,f_atomic_event,3,noun.food,0.33,yes, reason: noun.food
-baking_competition,1,1,2,PersonX enters a baking competition,enter:1,f_atomic_event,0,,,maybe,assente in WordNet
+baking_competition,1,1,2,PersonX enters a baking competition,enter:1,f_atomic_event,0,,,maybe,not found in WordNet
 balloon,1,1,1,PersonX gets a balloon,get:1,f_atomic_event,2,noun.artifact,1.0,yes, reason: noun.artifact
 banana,1,1,1,PersonX buys bananas,buy:1,f_atomic_event,2,noun.plant,0.5,maybe,"reason: noun.plant, physical share: 0.50"
 band_aid,1,1,2,PersonX gets a band aid,get:1,f_atomic_event,2,noun.artifact,0.5,yes, reason: noun.artifact
@@ -563,18 +563,18 @@ building,1,1,1,PersonX enters the building,enter:1,f_atomic_event,4,noun.artifac
 bull,1,1,1,PersonX shoots the bull,shoot:1,f_atomic_event,11,noun.animal,0.0,no,"reason: noun.animal, no physical share"
 bullet,1,1,1,PersonX takes a bullet,take:1,f_atomic_event,3,noun.artifact,0.67,yes, reason: noun.artifact
 bump,1,1,1,PersonX hits a bump,hit:1,f_atomic_event,3,noun.state,0.0,no,"reason: noun.state, no physical share"
-bus_tour,1,1,2,PersonX takes a bus tour,take:1,f_atomic_event,0,,,maybe,assente in WordNet
+bus_tour,1,1,2,PersonX takes a bus tour,take:1,f_atomic_event,0,,,maybe,not found in WordNet
 bush,1,1,1,PersonX beats around the bush,beat:1,f_atomic_event,7,noun.plant,0.0,maybe,"reason: noun.plant, physical share: 0.00"
 cab,1,1,1,PersonX takes a cab,take:1,f_atomic_event,3,noun.artifact,1.0,yes, reason: noun.artifact
-cab_home,1,1,2,PersonX takes a cab home,take:1,f_atomic_event,0,,,maybe,assente in WordNet
+cab_home,1,1,2,PersonX takes a cab home,take:1,f_atomic_event,0,,,maybe,not found in WordNet
 calf,1,1,1,PersonX kills the fatted calf,kill:1,f_atomic_event,4,noun.animal,0.25,no,"reason: noun.animal, no physical share"
 campaign,1,1,1,PersonX takes ___ in the campaign,take:1,f_atomic_event,4,noun.event,0.0,no,"reason: noun.event, no physical share"
 cancer,1,1,1,PersonX beats the cancer,beat:1,f_atomic_event,5,noun.state,0.2,no,"reason: noun.state, no physical share"
 candy_bar,1,1,2,PersonX sells candy bars,sell:1,f_atomic_event,1,noun.food,1.0,yes, reason: noun.food
-capital_city,1,1,2,PersonX takes ___ to the capital city of,take:1,f_atomic_event,0,,,maybe,assente in WordNet
-car_accident,1,1,2,PersonX gets into a car accident,get:1,f_atomic_event,0,,,maybe,assente in WordNet
+capital_city,1,1,2,PersonX takes ___ to the capital city of,take:1,f_atomic_event,0,,,maybe,not found in WordNet
+car_accident,1,1,2,PersonX gets into a car accident,get:1,f_atomic_event,0,,,maybe,not found in WordNet
 car_door,1,1,2,PersonX opens the car door,open:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
-car_wash,1,1,2,PersonX takes ___ to the car wash,take:1,f_atomic_event,0,,,maybe,assente in WordNet
+car_wash,1,1,2,PersonX takes ___ to the car wash,take:1,f_atomic_event,0,,,maybe,not found in WordNet
 card,1,1,1,PersonX gets a card,get:1,f_atomic_event,11,noun.artifact,0.27,yes, reason: noun.artifact
 career,1,1,1,PersonX enters upon a career,enter:1,f_atomic_event,2,noun.act,0.0,no,"reason: noun.act, no physical share"
 carnival,1,1,1,PersonX takes ___ to the carnival,take:1,f_atomic_event,3,noun.act,0.0,no,"reason: noun.act, no physical share"
@@ -597,7 +597,7 @@ classroom,1,1,1,PersonX enters the classroom,enter:1,f_atomic_event,1,noun.artif
 claws,1,1,1,PersonX gets PersonX's claws out,get:1,f_atomic_event,4,noun.animal,0.25,no,"reason: noun.animal, no physical share"
 cleaner,1,1,1,PersonX takes ___ to the dry cleaners,take:1,f_atomic_event,3,noun.artifact,0.33,yes, reason: noun.artifact
 clock,1,1,1,PersonX beats the clock,beat:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
-closet_door,1,1,2,PersonX opens the closet door,open:1,f_atomic_event,0,,,maybe,assente in WordNet
+closet_door,1,1,2,PersonX opens the closet door,open:1,f_atomic_event,0,,,maybe,not found in WordNet
 cloth,1,1,1,PersonX cuts PersonX's coat according to PersonX's cloth,accord:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 clue,1,1,1,PersonX gives PersonY a clue,give:1,f_atomic_event,2,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 coat,1,1,1,PersonX cuts PersonX's coat according to PersonX's cloth,cut:1,f_atomic_event,3,noun.artifact,0.67,yes, reason: noun.artifact
@@ -607,9 +607,9 @@ complaint,1,1,1,PersonX files a complaint,file:1,f_atomic_event,5,noun.state,0.0
 confidence,1,1,1,PersonX gives PersonY confidence,give:1,f_atomic_event,5,noun.cognition,0.0,no,"reason: noun.cognition, no physical share"
 consent,1,1,1,PersonX gives PersonX's consent,give:1,f_atomic_event,1,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 contact_lens,1,1,2,PersonX gets contact lenses,get:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
-cooking_class,1,1,2,PersonX takes a cooking class,take:1,f_atomic_event,0,,,maybe,assente in WordNet
-copy_book,1,1,2,PersonX blots PersonX's copy book,,f_atomic_event,0,,,maybe,assente in WordNet
-costume_contest,1,1,2,PersonX enters a costume contest,enter:1,f_atomic_event,0,,,maybe,assente in WordNet
+cooking_class,1,1,2,PersonX takes a cooking class,take:1,f_atomic_event,0,,,maybe,not found in WordNet
+copy_book,1,1,2,PersonX blots PersonX's copy book,,f_atomic_event,0,,,maybe,not found in WordNet
+costume_contest,1,1,2,PersonX enters a costume contest,enter:1,f_atomic_event,0,,,maybe,not found in WordNet
 couch,1,1,1,PersonX buys a new couch,buy:1,f_atomic_event,3,noun.artifact,1.0,yes, reason: noun.artifact
 counsel,1,1,1,PersonX gives PersonY counsel,give:1,f_atomic_event,2,noun.person,0.0,no,"reason: noun.person, no physical share"
 counseling,1,1,1,PersonX gets counseling,get:1,f_atomic_event,1,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
@@ -618,19 +618,19 @@ couple,1,1,1,PersonX gives PersonY a couple,give:1,f_atomic_event,5,noun.group,0
 cover,1,1,1,PersonX hides under the covers,hide:1,f_atomic_event,10,noun.artifact,0.6,yes, reason: noun.artifact
 crack,1,1,1,PersonX takes a crack at ___,take:1,f_atomic_event,10,noun.object,0.3,yes, reason: noun.object
 cradle,1,1,1,PersonX robs the cradle,rob:1,f_atomic_event,4,noun.artifact,0.5,yes, reason: noun.artifact
-craigslist,1,1,1,PersonX sells ___ on craigslist,sell:1,f_atomic_event,0,,,maybe,assente in WordNet
+craigslist,1,1,1,PersonX sells ___ on craigslist,sell:1,f_atomic_event,0,,,maybe,not found in WordNet
 crap,1,1,1,PersonX cuts the crap,cut:1,f_atomic_event,2,noun.substance,0.5,yes, reason: noun.substance
-cream_cone,1,1,2,PersonX buys an ice cream cone,buy:1,f_atomic_event,0,,,maybe,assente in WordNet
+cream_cone,1,1,2,PersonX buys an ice cream cone,buy:1,f_atomic_event,0,,,maybe,not found in WordNet
 cruise,1,1,1,PersonX takes a cruise,take:1,f_atomic_event,1,noun.act,0.0,no,"reason: noun.act, no physical share"
-curveball,1,1,1,PersonX learns how to throw a curveball,throw:1,f_atomic_event,0,,,maybe,assente in WordNet
+curveball,1,1,1,PersonX learns how to throw a curveball,throw:1,f_atomic_event,0,,,maybe,not found in WordNet
 custody,1,1,1,PersonX takes PersonY into custody,take:1,f_atomic_event,3,noun.state,0.0,no,"reason: noun.state, no physical share"
 cycle,1,1,1,PersonX breaks the cycle,break:1,f_atomic_event,6,noun.time,0.17,no,"reason: noun.time, no physical share"
 cylinder,1,1,1,PersonX fires on all cylinders,,f_atomic_event,4,noun.shape,0.5,maybe,"reason: noun.shape, physical share: 0.50"
 daisy,1,1,1,PersonX pushes up daisies,push:1,f_atomic_event,1,noun.plant,0.0,maybe,"reason: noun.plant, physical share: 0.00"
-dancing_class,1,1,2,PersonX takes a dancing class,take:1,f_atomic_event,0,,,maybe,assente in WordNet
+dancing_class,1,1,2,PersonX takes a dancing class,take:1,f_atomic_event,0,,,maybe,not found in WordNet
 darling,1,1,1,PersonX kills PersonX's darlings,kill:1,f_atomic_event,2,noun.person,0.5,maybe,"reason: noun.person, physical share: 0.50"
 dash,1,1,1,PersonX cuts a dash,cut:1,f_atomic_event,6,noun.attribute,0.0,no,"reason: noun.attribute, no physical share"
-day_trip,1,1,2,PersonX takes a day trip,take:1,f_atomic_event,0,,,maybe,assente in WordNet
+day_trip,1,1,2,PersonX takes a day trip,take:1,f_atomic_event,0,,,maybe,not found in WordNet
 deadlock,1,1,1,PersonX breaks the deadlock,break:1,f_atomic_event,1,noun.state,0.0,no,"reason: noun.state, no physical share"
 decision,1,1,1,PersonX takes PersonY decision,take:1,f_atomic_event,5,noun.act,0.0,no,"reason: noun.act, no physical share"
 demand,1,1,1,PersonX pays ___ on demand,pay:1,f_atomic_event,5,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
@@ -643,8 +643,8 @@ dividend,1,1,1,PersonX pays dividends,pay:1,f_atomic_event,3,noun.possession,0.0
 dodge,1,1,1,PersonX gets out of dodge,get:1,f_atomic_event,3,noun.cognition,0.0,no,"reason: noun.cognition, no physical share"
 dog_food,1,1,2,PersonX buys dog food,buy:1,f_atomic_event,1,noun.food,1.0,yes, reason: noun.food
 dream,1,1,1,PersonX follows PersonX's dream,follow:1,f_atomic_event,6,noun.cognition,0.0,no,"reason: noun.cognition, no physical share"
-dream_car,1,1,2,PersonX buys PersonX's dream car,buy:1,f_atomic_event,0,,,maybe,assente in WordNet
-dream_job,1,1,2,PersonX gets PersonX's dream job,get:1,f_atomic_event,0,,,maybe,assente in WordNet
+dream_car,1,1,2,PersonX buys PersonX's dream car,buy:1,f_atomic_event,0,,,maybe,not found in WordNet
+dream_job,1,1,2,PersonX gets PersonX's dream job,get:1,f_atomic_event,0,,,maybe,not found in WordNet
 drift,1,1,1,PersonX gets the drift,get:1,f_atomic_event,7,noun.phenomenon,0.29,no,"reason: noun.phenomenon, no physical share"
 driving,1,1,1,PersonX takes PersonX's driving test,take:1,f_atomic_event,2,noun.act,0.0,no,"reason: noun.act, no physical share"
 drug,1,1,1,PersonX does drugs,do:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
@@ -653,9 +653,9 @@ due,1,1,1,PersonX pays PersonX's dues,pay:1,f_atomic_event,2,noun.attribute,0.0,
 duty,1,1,1,PersonX enters upon the duties,enter:1,f_atomic_event,3,noun.act,0.0,no,"reason: noun.act, no physical share"
 easter,1,1,1,PersonX gets ___ for easter,get:1,f_atomic_event,2,noun.time,0.0,no,"reason: noun.time, no physical share"
 edge,1,1,1,PersonX pushes PersonY over the edge,push:1,f_atomic_event,6,noun.location,0.33,maybe,"reason: noun.location, physical share: 0.33"
-edgeway,1,1,1,PersonX not is able to get a word in edgeways,get:1,f_atomic_event,0,,,maybe,assente in WordNet
+edgeway,1,1,1,PersonX not is able to get a word in edgeways,get:1,f_atomic_event,0,,,maybe,not found in WordNet
 effect,1,1,1,PersonX effects PersonY's escape,,f_atomic_event,6,noun.phenomenon,0.0,no,"reason: noun.phenomenon, no physical share"
-email_button,1,1,2,PersonX clicks on the email button,click:1,f_atomic_event,0,,,maybe,assente in WordNet
+email_button,1,1,2,PersonX clicks on the email button,click:1,f_atomic_event,0,,,maybe,not found in WordNet
 emperor,1,1,1,PersonX pays ___ to the emperor,pay:1,f_atomic_event,4,noun.person,0.25,no,"reason: noun.person, no physical share"
 employee,1,1,1,PersonX fires the employee,fire:1,f_atomic_event,1,noun.person,0.0,no,"reason: noun.person, no physical share"
 employment,1,1,1,PersonX gives PersonY employment,give:1,f_atomic_event,4,noun.state,0.0,no,"reason: noun.state, no physical share"
@@ -664,7 +664,7 @@ entrance,1,1,1,PersonX forces PersonY entrance,force:1,f_atomic_event,3,noun.art
 envelope,1,1,1,PersonX opens the envelope,open:1,f_atomic_event,6,noun.artifact,0.67,yes, reason: noun.artifact
 eskimo,1,1,1,PersonX sells ice to eskimos,sell:1,f_atomic_event,2,noun.person,0.0,no,"reason: noun.person, no physical share"
 evening,1,1,1,PersonX gets ___ that evening,get:1,f_atomic_event,3,noun.time,0.0,no,"reason: noun.time, no physical share"
-everyday,1,1,1,PersonX takes ___ everyday,take:1,f_atomic_event,0,,,maybe,assente in WordNet
+everyday,1,1,1,PersonX takes ___ everyday,take:1,f_atomic_event,0,,,maybe,not found in WordNet
 evidence,1,1,1,PersonX gives PersonY evidence,give:1,f_atomic_event,3,noun.cognition,0.0,no,"reason: noun.cognition, no physical share"
 examination,1,1,1,PersonX takes PersonY examination,take:1,f_atomic_event,5,noun.act,0.0,no,"reason: noun.act, no physical share"
 excuse,1,1,1,PersonX gives PersonY excuse,give:1,f_atomic_event,3,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
@@ -673,7 +673,7 @@ experience,1,1,1,PersonX gives PersonY experience,give:1,f_atomic_event,3,noun.c
 explanation,1,1,1,PersonX gives PersonY explanation,give:1,f_atomic_event,3,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 expression,1,1,1,PersonX gives PersonY expression,give:1,f_atomic_event,9,noun.attribute,0.0,no,"reason: noun.attribute, no physical share"
 eye_doctor,1,1,2,PersonX takes ___ to the eye doctor,take:1,f_atomic_event,1,noun.person,0.0,no,"reason: noun.person, no physical share"
-f_bomb,1,1,2,PersonX drops the f-bomb,drop:1,f_atomic_event,0,,,maybe,assente in WordNet
+f_bomb,1,1,2,PersonX drops the f-bomb,drop:1,f_atomic_event,0,,,maybe,not found in WordNet
 fabric,1,1,1,PersonX buys fabric,buy:1,f_atomic_event,2,noun.artifact,0.5,yes, reason: noun.artifact
 ferry,1,1,1,PersonX takes a ferry,take:1,f_atomic_event,2,noun.artifact,0.5,yes, reason: noun.artifact
 fiddle,1,1,1,PersonX fiddles while rome burns,,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
@@ -683,14 +683,14 @@ fill,1,1,1,PersonX gets PersonX's fill,get:1,f_atomic_event,2,noun.quantity,0.5,
 film,1,1,1,PersonX watches the film,watch:1,f_atomic_event,5,noun.communication,0.6,maybe,"reason: noun.communication, physical share: 0.60"
 fine,1,1,1,PersonX pays a big fine,pay:1,f_atomic_event,1,noun.possession,0.0,maybe,"reason: noun.possession, physical share: 0.00"
 fire_alarm,1,1,2,PersonX hears the fire alarm,hear:1,f_atomic_event,2,noun.communication,0.5,maybe,"reason: noun.communication, physical share: 0.50"
-firehose,1,1,1,PersonX drinks from a firehose,drink:1,f_atomic_event,0,,,maybe,assente in WordNet
+firehose,1,1,1,PersonX drinks from a firehose,drink:1,f_atomic_event,0,,,maybe,not found in WordNet
 fishing,1,1,1,PersonX takes PersonY fishing,take:1,f_atomic_event,2,noun.act,0.0,no,"reason: noun.act, no physical share"
 fix,1,1,1,PersonX gets a fix,get:1,f_atomic_event,5,noun.state,0.0,no,"reason: noun.state, no physical share"
 floodgate,1,1,1,PersonX opens the floodgates,open:1,f_atomic_event,2,noun.cognition,0.5,maybe,"reason: noun.cognition, physical share: 0.50"
 flu,1,1,1,PersonX gets the flu,get:1,f_atomic_event,1,noun.state,0.0,no,"reason: noun.state, no physical share"
 fly,1,1,1,PersonX wouldnt hurts a fly,hurt:1,f_atomic_event,5,noun.animal,0.6,maybe,"reason: noun.animal, physical share: 0.60"
 flyer,1,1,1,PersonX takes a flyer,take:1,f_atomic_event,3,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
-food_fight,1,1,2,PersonX starts a food fight,start:1,f_atomic_event,0,,,maybe,assente in WordNet
+food_fight,1,1,2,PersonX starts a food fight,start:1,f_atomic_event,0,,,maybe,not found in WordNet
 football_game,1,1,2,PersonX watches the football game,watch:1,f_atomic_event,1,noun.act,0.0,no,"reason: noun.act, no physical share"
 footstep,1,1,1,PersonX follows in PersonY's footsteps,follow:1,f_atomic_event,3,noun.event,0.0,no,"reason: noun.event, no physical share"
 fortune,1,1,1,PersonX gives hostage to fortune,give:1,f_atomic_event,4,noun.phenomenon,0.0,no,"reason: noun.phenomenon, no physical share"
@@ -718,12 +718,12 @@ goose,1,1,1,PersonX kills the goose that lays the golden eggs,kill:1,f_atomic_ev
 grave,1,1,1,PersonX takes ___ to the grave,take:1,f_atomic_event,3,noun.time,0.33,maybe,"reason: noun.time, physical share: 0.33"
 grief,1,1,1,PersonX gives PersonY grief,give:1,f_atomic_event,2,noun.feeling,0.0,no,"reason: noun.feeling, no physical share"
 grin,1,1,1,PersonX gives PersonY a grin,give:1,f_atomic_event,1,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
-groomer,1,1,1,PersonX takes ___ to the groomer,take:1,f_atomic_event,0,,,maybe,assente in WordNet
+groomer,1,1,1,PersonX takes ___ to the groomer,take:1,f_atomic_event,0,,,maybe,not found in WordNet
 guidance,1,1,1,PersonX gives PersonY guidance,give:1,f_atomic_event,3,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 gulp,1,1,1,PersonX takes a big gulp,take:1,f_atomic_event,2,noun.act,0.0,no,"reason: noun.act, no physical share"
 gunfight,1,1,1,PersonX brings a knife to a gunfight,bring:1,f_atomic_event,1,noun.act,0.0,no,"reason: noun.act, no physical share"
 gunner,1,1,1,PersonX kisses the gunners daughter,kiss:1,f_atomic_event,1,noun.person,0.0,no,"reason: noun.person, no physical share"
-gym_membership,1,1,2,PersonX buys a gym membership,buy:1,f_atomic_event,0,,,maybe,assente in WordNet
+gym_membership,1,1,2,PersonX buys a gym membership,buy:1,f_atomic_event,0,,,maybe,not found in WordNet
 hackle,1,1,1,PersonX raises PersonY's hackles,raise:1,f_atomic_event,1,noun.animal,0.0,no,"reason: noun.animal, no physical share"
 handle,1,1,1,PersonX gets a handle on ___,get:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 hang,1,1,1,PersonX gets the hang of it,get:1,f_atomic_event,3,noun.cognition,0.0,no,"reason: noun.cognition, no physical share"
@@ -731,12 +731,12 @@ hay,1,1,1,PersonX hits the hay,hit:1,f_atomic_event,1,noun.food,1.0,yes, reason:
 headline,1,1,1,PersonX hits the headlines,hit:1,f_atomic_event,1,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 headphone,1,1,1,PersonX buys new headphones,buy:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 heel,1,1,1,PersonX kicks up PersonX's heels,kick:1,f_atomic_event,6,noun.artifact,0.67,yes, reason: noun.artifact
-hither,1,1,1,PersonX encourages PersonY's ___ hither,encourage:1,f_atomic_event,0,,,maybe,assente in WordNet
+hither,1,1,1,PersonX encourages PersonY's ___ hither,encourage:1,f_atomic_event,0,,,maybe,not found in WordNet
 homage,1,1,1,PersonX pays PersonY homage,pay:1,f_atomic_event,1,noun.act,0.0,no,"reason: noun.act, no physical share"
-home_fire,1,1,2,PersonX keeps the home fires burning,keep:1,f_atomic_event,0,,,maybe,assente in WordNet
-homerun,1,1,1,PersonX hits a homerun,hit:1,f_atomic_event,0,,,maybe,assente in WordNet
+home_fire,1,1,2,PersonX keeps the home fires burning,keep:1,f_atomic_event,0,,,maybe,not found in WordNet
+homerun,1,1,1,PersonX hits a homerun,hit:1,f_atomic_event,0,,,maybe,not found in WordNet
 horn,1,1,1,PersonX locks horns,lock:1,f_atomic_event,11,noun.artifact,0.73,yes, reason: noun.artifact
-horror_movie,1,1,2,PersonX watches a horror movie,watch:1,f_atomic_event,0,,,maybe,assente in WordNet
+horror_movie,1,1,2,PersonX watches a horror movie,watch:1,f_atomic_event,0,,,maybe,not found in WordNet
 hostage,1,1,1,PersonX gives hostage to fortune,give:1,f_atomic_event,1,noun.person,0.0,no,"reason: noun.person, no physical share"
 hotel,1,1,1,PersonX gets back to the hotel,get:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 hotel_room,1,1,2,PersonX gets a hotel room,get:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
@@ -753,12 +753,12 @@ inventory,1,1,1,PersonX takes PersonY inventory,take:1,f_atomic_event,5,noun.com
 invitation,1,1,1,PersonX gets an invitation,get:1,f_atomic_event,2,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 issue,1,1,1,PersonX pays ___ to issues,pay:1,f_atomic_event,11,noun.cognition,0.09,no,"reason: noun.cognition, no physical share"
 jackpot,1,1,1,PersonX hits the jackpot,hit:1,f_atomic_event,2,noun.possession,0.0,maybe,"reason: noun.possession, physical share: 0.00"
-jaw_drop,1,1,2,PersonX makes PersonY's jaw drop,make:1,f_atomic_event,0,,,maybe,assente in WordNet
+jaw_drop,1,1,2,PersonX makes PersonY's jaw drop,make:1,f_atomic_event,0,,,maybe,not found in WordNet
 jewelry,1,1,1,PersonX sells PersonX's jewelry,sell:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
-job_offer,1,1,2,PersonX gets a job offer,get:1,f_atomic_event,0,,,maybe,assente in WordNet
+job_offer,1,1,2,PersonX gets a job offer,get:1,f_atomic_event,0,,,maybe,not found in WordNet
 juice,1,1,1,PersonX gets PersonX's juices flowing,flow:1,f_atomic_event,4,noun.food,0.25,yes, reason: noun.food
 keyboard,1,1,1,PersonX buys a new keyboard,buy:1,f_atomic_event,2,noun.artifact,1.0,yes, reason: noun.artifact
-kickball,1,1,1,PersonX plays kickball,play:1,f_atomic_event,0,,,maybe,assente in WordNet
+kickball,1,1,1,PersonX plays kickball,play:1,f_atomic_event,0,,,maybe,not found in WordNet
 killing,1,1,1,PersonX makes a killing,make:1,f_atomic_event,3,noun.event,0.0,no,"reason: noun.event, no physical share"
 kit,1,1,1,PersonX buys a kit,buy:1,f_atomic_event,3,noun.artifact,0.67,yes, reason: noun.artifact
 kite,1,1,1,PersonX takes PersonY's kite,take:1,f_atomic_event,4,noun.possession,0.25,maybe,"reason: noun.possession, physical share: 0.25"
@@ -767,7 +767,7 @@ lapel,1,1,1,PersonX grabs by the lapels,,f_atomic_event,1,noun.artifact,1.0,yes,
 laugh,1,1,1,PersonX gets the last laugh,get:1,f_atomic_event,3,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 leather,1,1,1,PersonX slaps leather,slap:1,f_atomic_event,1,noun.substance,1.0,yes, reason: noun.substance
 lecture,1,1,1,PersonX gives PersonY a lecture,give:1,f_atomic_event,3,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
-lemonade_stand,1,1,2,PersonX opens a lemonade stand,open:1,f_atomic_event,0,,,maybe,assente in WordNet
+lemonade_stand,1,1,2,PersonX opens a lemonade stand,open:1,f_atomic_event,0,,,maybe,not found in WordNet
 lid,1,1,1,PersonX opens the lid,open:1,f_atomic_event,3,noun.body,0.67,maybe,"reason: noun.body, physical share: 0.67"
 lie,1,1,1,PersonX lives a lie,live:1,f_atomic_event,3,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 lightning,1,1,1,PersonX hits by lightning,hit:1,f_atomic_event,2,noun.phenomenon,0.0,no,"reason: noun.phenomenon, no physical share"
@@ -780,7 +780,7 @@ lollipop,1,1,1,PersonX gives ___ a lollipop,give:1,f_atomic_event,2,noun.food,1.
 loss,1,1,1,PersonX cuts PersonX's losses,cut:1,f_atomic_event,8,noun.possession,0.0,maybe,"reason: noun.possession, physical share: 0.00"
 luck,1,1,1,PersonX pushes PersonX's luck,push:1,f_atomic_event,3,noun.state,0.0,no,"reason: noun.state, no physical share"
 lump,1,1,1,PersonX takes PersonX's lumps,take:1,f_atomic_event,4,noun.group,0.25,maybe,"reason: noun.group, physical share: 0.25"
-lunch_break,1,1,2,PersonX takes PersonX's lunch break,take:1,f_atomic_event,0,,,maybe,assente in WordNet
+lunch_break,1,1,2,PersonX takes PersonX's lunch break,take:1,f_atomic_event,0,,,maybe,not found in WordNet
 makeup,1,1,1,PersonX gets PersonX's makeup done,get:1,f_atomic_event,3,noun.artifact,0.33,yes, reason: noun.artifact
 manicure,1,1,1,PersonX gets a manicure,get:1,f_atomic_event,1,noun.act,0.0,no,"reason: noun.act, no physical share"
 manufacturer,1,1,1,PersonX follows the manufacturer 's ___,follow:1,f_atomic_event,2,noun.group,0.0,maybe,"reason: noun.group, physical share: 0.00"
@@ -792,11 +792,11 @@ meat,1,1,1,PersonX beats the meat,beat:1,f_atomic_event,3,noun.food,0.33,yes, re
 medal,1,1,1,PersonX gets a medal,get:1,f_atomic_event,1,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 mess,1,1,1,PersonX sells PersonY's ___ for a mess,sell:1,f_atomic_event,6,noun.state,0.5,maybe,"reason: noun.state, physical share: 0.50"
 messenger,1,1,1,PersonX shoots the messenger,shoot:1,f_atomic_event,1,noun.person,0.0,no,"reason: noun.person, no physical share"
-messy,1,1,1,PersonX gets messy,get:1,f_atomic_event,0,,,maybe,assente in WordNet
+messy,1,1,1,PersonX gets messy,get:1,f_atomic_event,0,,,maybe,not found in WordNet
 metal_detector,1,1,2,PersonX buys a metal detector,buy:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
-mic,1,1,1,PersonX drops the mic,drop:1,f_atomic_event,0,,,maybe,assente in WordNet
+mic,1,1,1,PersonX drops the mic,drop:1,f_atomic_event,0,,,maybe,not found in WordNet
 microwave,1,1,1,PersonX buys a new microwave,buy:1,f_atomic_event,2,noun.phenomenon,0.5,maybe,"reason: noun.phenomenon, physical share: 0.50"
-midnight_oil,1,1,2,PersonX burns the midnight oil,burn:1,f_atomic_event,0,,,maybe,assente in WordNet
+midnight_oil,1,1,2,PersonX burns the midnight oil,burn:1,f_atomic_event,0,,,maybe,not found in WordNet
 miss,1,1,1,PersonX gives ___ a miss,give:1,f_atomic_event,3,noun.person,0.0,no,"reason: noun.person, no physical share"
 mold,1,1,1,PersonX breaks the mold,break:1,f_atomic_event,8,noun.shape,0.5,maybe,"reason: noun.shape, physical share: 0.50"
 monkey,1,1,1,PersonX not gives a monkeys,give:1,f_atomic_event,2,noun.animal,0.0,no,"reason: noun.animal, no physical share"
@@ -816,8 +816,8 @@ oath,1,1,1,PersonX takes PersonY oath,take:1,f_atomic_event,3,noun.communication
 occasion,1,1,1,PersonX buys ___ for the occasion,buy:1,f_atomic_event,5,noun.event,0.0,no,"reason: noun.event, no physical share"
 ocean,1,1,1,PersonX takes ___ to the ocean,take:1,f_atomic_event,2,noun.object,0.5,yes, reason: noun.object
 oil_change,1,1,2,PersonX gets an oil change,get:1,f_atomic_event,1,noun.act,0.0,no,"reason: noun.act, no physical share"
-olympic,1,1,1,PersonX watches the olympics,watch:1,f_atomic_event,0,,,maybe,assente in WordNet
-online,1,1,1,PersonX finds one online,find:1,f_atomic_event,0,,,maybe,assente in WordNet
+olympic,1,1,1,PersonX watches the olympics,watch:1,f_atomic_event,0,,,maybe,not found in WordNet
+online,1,1,1,PersonX finds one online,find:1,f_atomic_event,0,,,maybe,not found in WordNet
 option,1,1,1,PersonX keeps PersonX's options open,keep:1,f_atomic_event,3,noun.possession,0.0,maybe,"reason: noun.possession, physical share: 0.00"
 outline,1,1,1,PersonX gives PersonY outline,give:1,f_atomic_event,3,noun.location,0.0,no,"reason: noun.location, no physical share"
 outside,1,1,1,PersonX takes PersonX's outside,take:1,f_atomic_event,2,noun.location,0.0,no,"reason: noun.location, no physical share"
@@ -837,11 +837,11 @@ past,1,1,1,PersonX takes ___ in the past,take:1,f_atomic_event,3,noun.time,0.0,n
 pat,1,1,1,PersonX gives PersonY a pat,give:1,f_atomic_event,2,noun.event,0.0,no,"reason: noun.event, no physical share"
 patch,1,1,1,PersonX hits a patch of black ice,hit:1,f_atomic_event,9,noun.attribute,0.56,maybe,"reason: noun.attribute, physical share: 0.56"
 pavement,1,1,1,PersonX hits the pavement,hit:1,f_atomic_event,3,noun.artifact,1.0,yes, reason: noun.artifact
-pawn_shop,1,1,2,PersonX takes ___ to a pawn shop,take:1,f_atomic_event,0,,,maybe,assente in WordNet
+pawn_shop,1,1,2,PersonX takes ___ to a pawn shop,take:1,f_atomic_event,0,,,maybe,not found in WordNet
 pay,1,1,1,PersonX serves without pay,serve:1,f_atomic_event,1,noun.possession,0.0,maybe,"reason: noun.possession, physical share: 0.00"
-pay_phone,1,1,2,PersonX finds a pay phone,find:1,f_atomic_event,0,,,maybe,assente in WordNet
-payday_loan,1,1,2,PersonX gets a payday loan,get:1,f_atomic_event,0,,,maybe,assente in WordNet
-paydirt,1,1,1,PersonX hits paydirt,hit:1,f_atomic_event,0,,,maybe,assente in WordNet
+pay_phone,1,1,2,PersonX finds a pay phone,find:1,f_atomic_event,0,,,maybe,not found in WordNet
+payday_loan,1,1,2,PersonX gets a payday loan,get:1,f_atomic_event,0,,,maybe,not found in WordNet
+paydirt,1,1,1,PersonX hits paydirt,hit:1,f_atomic_event,0,,,maybe,not found in WordNet
 peace,1,1,1,PersonX gives PersonY peace,give:1,f_atomic_event,5,noun.state,0.0,no,"reason: noun.state, no physical share"
 peck,1,1,1,PersonX gives PersonY a peck,give:1,f_atomic_event,3,noun.quantity,0.0,no,"reason: noun.quantity, no physical share"
 pedicure,1,1,1,PersonX gets a pedicure,get:1,f_atomic_event,1,noun.act,0.0,no,"reason: noun.act, no physical share"
@@ -855,7 +855,7 @@ photo,1,1,1,PersonX takes PersonY's photo,take:1,f_atomic_event,1,noun.artifact,
 pick,1,1,1,PersonX takes PersonX's pick,take:1,f_atomic_event,9,noun.cognition,0.44,maybe,"reason: noun.cognition, physical share: 0.44"
 pilot,1,1,1,PersonX gets PersonX's pilot 's license,get:1,f_atomic_event,6,noun.person,0.33,maybe,"reason: noun.person, physical share: 0.33"
 piper,1,1,1,PersonX pays the piper,pay:1,f_atomic_event,2,noun.person,0.0,no,"reason: noun.person, no physical share"
-plane_ride,1,1,2,PersonX takes PersonX's first plane ride,take:1,f_atomic_event,0,,,maybe,assente in WordNet
+plane_ride,1,1,2,PersonX takes PersonX's first plane ride,take:1,f_atomic_event,0,,,maybe,not found in WordNet
 plane_ticket,1,1,2,PersonX buys a plane ticket,buy:1,f_atomic_event,1,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 plant,1,1,1,PersonX buys a new plant,buy:1,f_atomic_event,4,noun.artifact,0.25,yes, reason: noun.artifact
 plenty,1,1,1,PersonX gives PersonY plenty,give:1,f_atomic_event,2,noun.attribute,0.0,no,"reason: noun.attribute, no physical share"
@@ -863,10 +863,10 @@ ploughshare,1,1,1,PersonX beats PersonX's swords into ploughshares,beat:1,f_atom
 plug,1,1,1,PersonX buys some ear plugs,buy:1,f_atomic_event,7,noun.artifact,0.71,yes, reason: noun.artifact
 pointer,1,1,1,PersonX shoots a three pointer,shoot:1,f_atomic_event,4,noun.communication,0.5,maybe,"reason: noun.communication, physical share: 0.50"
 poison,1,1,1,PersonX names your poison,name:1,f_atomic_event,2,noun.substance,0.5,yes, reason: noun.substance
-poker_tournament,1,1,2,PersonX enters a poker tournament,enter:1,f_atomic_event,0,,,maybe,assente in WordNet
+poker_tournament,1,1,2,PersonX enters a poker tournament,enter:1,f_atomic_event,0,,,maybe,not found in WordNet
 pole,1,1,1,PersonX hits a pole,hit:1,f_atomic_event,10,noun.artifact,0.4,yes, reason: noun.artifact
 police_car,1,1,2,PersonX sees a police car,see:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
-politic,1,1,1,PersonX takes ___ in politics,take:1,f_atomic_event,0,,,maybe,assente in WordNet
+politic,1,1,1,PersonX takes ___ in politics,take:1,f_atomic_event,0,,,maybe,not found in WordNet
 pool,1,1,1,PersonX pushes ___ into the pool,push:1,f_atomic_event,9,noun.artifact,0.33,yes, reason: noun.artifact
 pop_quiz,1,1,2,PersonX gives a pop quiz,give:1,f_atomic_event,1,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 popcorn,1,1,1,PersonX buys some popcorn,buy:1,f_atomic_event,2,noun.plant,0.5,maybe,"reason: noun.plant, physical share: 0.50"
@@ -890,7 +890,7 @@ rank,1,1,1,PersonX pulls rank,pull:1,f_atomic_event,5,noun.group,0.0,maybe,"reas
 rash,1,1,1,PersonX gets a rash,get:1,f_atomic_event,2,noun.state,0.0,no,"reason: noun.state, no physical share"
 rat,1,1,1,PersonX gives a rats arse,give:1,f_atomic_event,5,noun.animal,0.2,no,"reason: noun.animal, no physical share"
 reception,1,1,1,PersonX gives PersonY a reception,give:1,f_atomic_event,5,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
-rediscover_fire,1,1,2,PersonX rediscovers fire,,f_atomic_event,0,,,maybe,assente in WordNet
+rediscover_fire,1,1,2,PersonX rediscovers fire,,f_atomic_event,0,,,maybe,not found in WordNet
 refrigerator,1,1,1,PersonX takes ___ out of the refrigerator,take:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 release,1,1,1,PersonX obtains PersonY's release,obtain:1,f_atomic_event,12,noun.artifact,0.17,yes, reason: noun.artifact
 relief,1,1,1,PersonX gives PersonY relief,give:1,f_atomic_event,11,noun.feeling,0.09,no,"reason: noun.feeling, no physical share"
@@ -899,7 +899,7 @@ reply,1,1,1,PersonX gets a reply,get:1,f_atomic_event,2,noun.communication,0.0,m
 response,1,1,1,PersonX gets no response,get:1,f_atomic_event,7,noun.phenomenon,0.0,no,"reason: noun.phenomenon, no physical share"
 responsibility,1,1,1,PersonX takes PersonY responsibility,take:1,f_atomic_event,3,noun.act,0.0,no,"reason: noun.act, no physical share"
 rest,1,1,1,PersonX takes PersonX's rest,take:1,f_atomic_event,7,noun.relation,0.14,no,"reason: noun.relation, no physical share"
-restraining_order,1,1,2,PersonX gets a restraining order,get:1,f_atomic_event,0,,,maybe,assente in WordNet
+restraining_order,1,1,2,PersonX gets a restraining order,get:1,f_atomic_event,0,,,maybe,not found in WordNet
 restroom,1,1,1,PersonX needs to use the restroom,use:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 return,1,1,1,PersonX gets ___ in return,get:1,f_atomic_event,13,noun.communication,0.08,maybe,"reason: noun.communication, physical share: 0.08"
 ribbon,1,1,1,PersonX cuts the ribbon,cut:1,f_atomic_event,4,noun.object,0.75,yes, reason: noun.object
@@ -908,7 +908,7 @@ rise,1,1,1,PersonX gives rise to PersonY,give:1,f_atomic_event,10,noun.event,0.1
 risk,1,1,1,PersonX takes PersonY risk,take:1,f_atomic_event,4,noun.state,0.0,no,"reason: noun.state, no physical share"
 road_test,1,1,2,PersonX takes PersonX's road test,take:1,f_atomic_event,1,noun.cognition,0.0,no,"reason: noun.cognition, no physical share"
 rock_bottom,1,1,2,PersonX hits rock bottom,hit:1,f_atomic_event,1,noun.location,0.0,no,"reason: noun.location, no physical share"
-rome_burn,1,1,2,PersonX fiddles while rome burns,,f_atomic_event,0,,,maybe,assente in WordNet
+rome_burn,1,1,2,PersonX fiddles while rome burns,,f_atomic_event,0,,,maybe,not found in WordNet
 roof,1,1,1,PersonX hits the roof,hit:1,f_atomic_event,4,noun.artifact,0.75,yes, reason: noun.artifact
 rope,1,1,1,PersonX gives PersonX enough rope,give:1,f_atomic_event,2,noun.artifact,1.0,yes, reason: noun.artifact
 route,1,1,1,PersonX takes a different route,take:1,f_atomic_event,2,noun.location,0.5,maybe,"reason: noun.location, physical share: 0.50"
@@ -916,9 +916,9 @@ sale,1,1,1,PersonX buys ___ on sale,buy:1,f_atomic_event,5,noun.act,0.0,no,"reas
 sand,1,1,1,PersonX gets sand,get:1,f_atomic_event,3,noun.substance,0.33,yes, reason: noun.substance
 sandwich,1,1,1,PersonX buys a sandwich,buy:1,f_atomic_event,1,noun.food,1.0,yes, reason: noun.food
 sausage,1,1,1,PersonX hides the sausage,hide:1,f_atomic_event,2,noun.food,1.0,yes, reason: noun.food
-saving_account,1,1,2,PersonX opens a savings account,open:1,f_atomic_event,0,,,maybe,assente in WordNet
+saving_account,1,1,2,PersonX opens a savings account,open:1,f_atomic_event,0,,,maybe,not found in WordNet
 scene,1,1,1,PersonX flees the scene,flee:1,f_atomic_event,10,noun.location,0.2,no,"reason: noun.location, no physical share"
-school_supply,1,1,2,PersonX buys school supplies,buy:1,f_atomic_event,0,,,maybe,assente in WordNet
+school_supply,1,1,2,PersonX buys school supplies,buy:1,f_atomic_event,0,,,maybe,not found in WordNet
 school_year,1,1,2,PersonX buys ___ for the new school year,buy:1,f_atomic_event,1,noun.time,0.0,no,"reason: noun.time, no physical share"
 science,1,1,1,PersonX enters the science fair,enter:1,f_atomic_event,2,noun.cognition,0.0,no,"reason: noun.cognition, no physical share"
 score,1,1,1,PersonX gets a perfect score,get:1,f_atomic_event,11,noun.cognition,0.0,no,"reason: noun.cognition, no physical share"
@@ -930,14 +930,14 @@ seller,1,1,1,PersonX contacts the seller,contact:1,f_atomic_event,1,noun.person,
 sentence,1,1,1,PersonX sentences to prison,,f_atomic_event,3,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 set,1,1,1,PersonX buys a set,buy:1,f_atomic_event,13,noun.group,0.15,maybe,"reason: noun.group, physical share: 0.15"
 sheet,1,1,1,PersonX buys new sheets,buy:1,f_atomic_event,8,noun.object,0.62,yes, reason: noun.object
-shine_box,1,1,2,PersonX gets PersonX's shine box,get:1,f_atomic_event,0,,,maybe,assente in WordNet
+shine_box,1,1,2,PersonX gets PersonX's shine box,get:1,f_atomic_event,0,,,maybe,not found in WordNet
 shoe_store,1,1,2,PersonX takes ___ to the shoe store,take:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 short,1,1,1,PersonX gets PersonX's shorts in a knot,get:1,f_atomic_event,3,noun.artifact,0.67,yes, reason: noun.artifact
-should,1,1,1,PersonX shoulds break up,break:1,f_atomic_event,0,,,maybe,assente in WordNet
+should,1,1,1,PersonX shoulds break up,break:1,f_atomic_event,0,,,maybe,not found in WordNet
 shove,1,1,1,PersonX gives PersonY a shove,give:1,f_atomic_event,1,noun.act,0.0,no,"reason: noun.act, no physical share"
 shovel,1,1,1,PersonX grabs a shovel,grab:1,f_atomic_event,4,noun.artifact,0.75,yes, reason: noun.artifact
 shower,1,1,1,PersonX takes a cold shower,take:1,f_atomic_event,6,noun.artifact,0.17,yes, reason: noun.artifact
-sicker,1,1,1,PersonX gets sicker,get:1,f_atomic_event,0,,,maybe,assente in WordNet
+sicker,1,1,1,PersonX gets sicker,get:1,f_atomic_event,0,,,maybe,not found in WordNet
 sidewalk,1,1,1,PersonX lies on the sidewalk,lie:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 sight,1,1,1,PersonX hides in plain sight,hide:1,f_atomic_event,7,noun.cognition,0.0,no,"reason: noun.cognition, no physical share"
 silence,1,1,1,PersonX breaks the silence,break:1,f_atomic_event,4,noun.state,0.0,no,"reason: noun.state, no physical share"
@@ -950,11 +950,11 @@ slap,1,1,1,PersonX gives PersonY a slap,give:1,f_atomic_event,2,noun.event,0.0,n
 slavery,1,1,1,PersonX sells PersonY into slavery,sell:1,f_atomic_event,3,noun.state,0.0,no,"reason: noun.state, no physical share"
 slice,1,1,1,PersonX eats a slice,eat:1,f_atomic_event,6,noun.possession,0.5,maybe,"reason: noun.possession, physical share: 0.50"
 slip,1,1,1,PersonX gives PersonY the slip,give:1,f_atomic_event,15,noun.act,0.33,maybe,"reason: noun.act, physical share: 0.33"
-smartphone,1,1,1,PersonX buys a smartphone,buy:1,f_atomic_event,0,,,maybe,assente in WordNet
+smartphone,1,1,1,PersonX buys a smartphone,buy:1,f_atomic_event,0,,,maybe,not found in WordNet
 snag,1,1,1,PersonX hits a snag,hit:1,f_atomic_event,4,noun.shape,0.25,no,"reason: noun.shape, no physical share"
 snake,1,1,1,PersonX kills the snake,kill:1,f_atomic_event,5,noun.animal,0.6,maybe,"reason: noun.animal, physical share: 0.60"
-snooze_button,1,1,2,PersonX hits the snooze button,hit:1,f_atomic_event,0,,,maybe,assente in WordNet
-snowball_fight,1,1,2,PersonX has a snowball fight,have:1,f_atomic_event,0,,,maybe,assente in WordNet
+snooze_button,1,1,2,PersonX hits the snooze button,hit:1,f_atomic_event,0,,,maybe,not found in WordNet
+snowball_fight,1,1,2,PersonX has a snowball fight,have:1,f_atomic_event,0,,,maybe,not found in WordNet
 sofa,1,1,1,PersonX buys a new sofa,buy:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 solution,1,1,1,PersonX obtains PersonY solution,obtain:1,f_atomic_event,5,noun.substance,0.2,yes, reason: noun.substance
 soul,1,1,1,PersonX sells PersonX's soul,sell:1,f_atomic_event,5,noun.person,0.0,no,"reason: noun.person, no physical share"
@@ -989,8 +989,8 @@ stuffing,1,1,1,PersonX beats the stuffing out of ___,beat:1,f_atomic_event,2,nou
 stump,1,1,1,PersonX pulls up stumps,pull:1,f_atomic_event,4,noun.plant,0.5,maybe,"reason: noun.plant, physical share: 0.50"
 subject,1,1,1,PersonX pays ___ to the subject,pay:1,f_atomic_event,8,noun.communication,0.12,maybe,"reason: noun.communication, physical share: 0.12"
 sugar,1,1,1,PersonX forgets the sugar,forget:1,f_atomic_event,3,noun.food,0.67,yes, reason: noun.food
-summer_job,1,1,2,PersonX gets a summer job,get:1,f_atomic_event,0,,,maybe,assente in WordNet
-sun_rise,1,1,2,PersonX watches the sun rise,watch:1,f_atomic_event,0,,,maybe,assente in WordNet
+summer_job,1,1,2,PersonX gets a summer job,get:1,f_atomic_event,0,,,maybe,not found in WordNet
+sun_rise,1,1,2,PersonX watches the sun rise,watch:1,f_atomic_event,0,,,maybe,not found in WordNet
 supermarket,1,1,1,PersonX buys ___ at the supermarket,buy:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 surface,1,1,1,PersonX lies beneath the surface,lie:1,f_atomic_event,6,noun.artifact,0.5,yes, reason: noun.artifact
 swathe,1,1,1,PersonX cuts swathes,cut:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
@@ -1008,14 +1008,14 @@ temperature,1,1,1,PersonX takes PersonY's temperature,take:1,f_atomic_event,2,no
 tent,1,1,1,PersonX buys a new tent,buy:1,f_atomic_event,2,noun.artifact,1.0,yes, reason: noun.artifact
 term,1,1,1,PersonX distinguishes ___ from terms by following,distinguish:1,f_atomic_event,7,noun.communication,0.14,maybe,"reason: noun.communication, physical share: 0.14"
 testimony,1,1,1,PersonX gives PersonX's testimony,give:1,f_atomic_event,3,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
-tetanus_shot,1,1,2,PersonX gets a tetanus shot,get:1,f_atomic_event,0,,,maybe,assente in WordNet
+tetanus_shot,1,1,2,PersonX gets a tetanus shot,get:1,f_atomic_event,0,,,maybe,not found in WordNet
 text,1,1,1,PersonX gets a text,get:1,f_atomic_event,4,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
-thame,1,1,1,PersonX sets the thames on fire,set:1,f_atomic_event,0,,,maybe,assente in WordNet
+thame,1,1,1,PersonX sets the thames on fire,set:1,f_atomic_event,0,,,maybe,not found in WordNet
 thesis,1,1,1,PersonX borrows this thesis for use,borrow:1,f_atomic_event,2,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 thief,1,1,1,PersonX catches the thief,catch:1,f_atomic_event,1,noun.person,0.0,no,"reason: noun.person, no physical share"
 thinking,1,1,1,PersonX gets PersonY thinking,get:1,f_atomic_event,1,noun.cognition,0.0,no,"reason: noun.cognition, no physical share"
 thunder,1,1,1,PersonX steals PersonY's thunder,steal:1,f_atomic_event,3,noun.event,0.33,maybe,"reason: noun.event, physical share: 0.33"
-time_job,1,1,2,PersonX gets a part time job,get:1,f_atomic_event,0,,,maybe,assente in WordNet
+time_job,1,1,2,PersonX gets a part time job,get:1,f_atomic_event,0,,,maybe,not found in WordNet
 title,1,1,1,PersonX gives PersonY the title,give:1,f_atomic_event,10,noun.communication,0.0,maybe,"reason: noun.communication, physical share: 0.00"
 toaster,1,1,1,PersonX buys a new toaster,buy:1,f_atomic_event,2,noun.person,0.5,maybe,"reason: noun.person, physical share: 0.50"
 toilet,1,1,1,PersonX drops ___ in the toilet,drop:1,f_atomic_event,4,noun.artifact,0.5,yes, reason: noun.artifact
@@ -1064,4 +1064,4 @@ writ,1,1,1,PersonX drops the writ,drop:1,f_atomic_event,1,noun.communication,0.0
 yacht,1,1,1,PersonX buys a yacht,buy:1,f_atomic_event,1,noun.artifact,1.0,yes, reason: noun.artifact
 yard_sale,1,1,2,PersonX buys ___ at a yard sale,buy:1,f_atomic_event,1,noun.act,0.0,no,"reason: noun.act, no physical share"
 yeast,1,1,1,PersonX forgets the yeast,forget:1,f_atomic_event,2,noun.substance,0.5,yes, reason: noun.substance
-youtube,1,1,1,PersonX watches videos on youtube,watch:1,f_atomic_event,0,,,maybe,assente in WordNet
+youtube,1,1,1,PersonX watches videos on youtube,watch:1,f_atomic_event,0,,,maybe,not found in WordNet

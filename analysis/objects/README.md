@@ -13,7 +13,7 @@ Extracts entity candidates from human-filtered forensic events and classifies th
 
 ### Requirements
 
-Use a Python kernel providing pandas, **spaCy**, the **`en_core_web_sm`** model, **NLTK**, and the **WordNet** corpus. The extra NLP packages and resources are not bundled in the main Poetry environment. The notebook contains a WordNet download request during initialization when run.
+Use the project's Poetry environment as the notebook kernel. `poetry install` provides pandas, **spaCy**, the **`en_core_web_sm`** model (3.8.0, downloaded from the spaCy models GitHub releases), and **NLTK**. The **WordNet** corpus is not a Poetry dependency: the notebook downloads it during initialization, which needs network access the first time.
 
 The supplied `data/objects/en_conceptnet.json` is a separate resource and is not used by this notebook.
 

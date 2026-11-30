@@ -3,10 +3,10 @@
   "unique_events": 4648,
   "mentions_kept": 3318,
   "discard_reasons": {
-    "scartato: testa generica/persona/astratta": 449,
-    "scartato: nome proprio": 34,
-    "scartato: testa troppo corta": 16,
-    "scartato: caratteri non alfabetici": 2
+    "discarded: generic/person/abstract head": 449,
+    "discarded: proper noun": 34,
+    "discarded: head too short": 16,
+    "discarded: non-alphabetic characters": 2
   },
   "distinct_entities": 1066,
   "entities_in_1_event": 574

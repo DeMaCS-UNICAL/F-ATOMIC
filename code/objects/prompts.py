@@ -1,5 +1,5 @@
 """
-    messages = build_messages("crowbar", sense="...", events=["PersonX ...", ...])
+    messages = build_messages("crowbar")
     ctxs = parse_output(raw_text)          # list of validated ObjectContext
     problems = check_contexts(ctxs)        # content checks (empty list = ok)
 """
@@ -7,7 +7,7 @@ import json
 import re
 from typing import Dict, List, Optional
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 EXAMPLE_ENTITY = "crowbar"
 EXCLUDED_ENTITIES = {EXAMPLE_ENTITY}
@@ -29,13 +29,21 @@ class ObjectContext(BaseModel):
     crime_category: str
     crime_subcategory: str
     brief_context: str
-    IsA: str
+    IsA: List[str] = Field(default_factory=list)
     UsedFor: List[str] = Field(default_factory=list)
     AtLocation: List[str] = Field(default_factory=list)
     MadeOf: List[str] = Field(default_factory=list)
     PartOf: List[str] = Field(default_factory=list)
     HasProperty: List[str] = Field(default_factory=list)
     HasA: List[str] = Field(default_factory=list)
+
+    @field_validator("IsA", mode="before")
+    @classmethod
+    def _isa_as_list(cls, v):
+        # Accept a bare string (older outputs / model slips) and wrap it in a list.
+        if v is None:
+            return []
+        return [v] if isinstance(v, str) else v
 
 
 def parse_output(raw: str) -> List[ObjectContext]:
@@ -87,7 +95,7 @@ EXAMPLE_OUTPUT = """[
     "crime_category": "Property Crimes",
     "crime_subcategory": "Burglary",
     "brief_context": "PersonX uses a crowbar to force open a rear door and enter a house to steal.",
-    "IsA": "instrument",
+    "IsA": ["instrument", "burglary tool"],
     "UsedFor": ["force entry", "pry open doors"],
     "AtLocation": ["tool bag", "garage"],
     "MadeOf": ["steel"],
@@ -99,7 +107,7 @@ EXAMPLE_OUTPUT = """[
     "crime_category": "Violent Crimes",
     "crime_subcategory": "Assault",
     "brief_context": "PersonX swings a crowbar at another person during a fight to hurt them.",
-    "IsA": "weapon",
+    "IsA": ["weapon"],
     "UsedFor": ["strike a person", "threaten people"],
     "AtLocation": ["car trunk"],
     "MadeOf": ["steel"],
@@ -115,7 +123,7 @@ Your task is to take ONE entity (a physical object) and state what is commonly k
 ### CORE DIRECTIVE: "DIVERSE CONTEXTUAL BRANCHING"
 The role of an object changes with the context. Generate a **JSON LIST of 1 or 2 objects**, one per context:
 - Generate 2 contexts only when the entity plausibly appears in two DIFFERENT crime categories or subcategories. If only one context is realistic, generate one. Never invent a second context to reach two.
-- If the entity has no plausible criminal context at all, return an empty list: []
+- If the entity is not a tangible physical object (e.g. an idea, an activity, a piece of information), or has no plausible criminal context at all, return an empty list: []
 
 ### FORENSIC TAXONOMY
 {_taxonomy_text()}
@@ -133,7 +141,7 @@ Each item must be a short phrase stating something generally true of this kind o
 
 ### FIELDS
 - brief_context: ONE sentence starting with PersonX, describing the scenario that fixes the crime category for this context.
-- IsA: the general class the object belongs to, as a broad category noun of 1-2 words. 
+- IsA: the general classes the object belongs to in this context: a list of 1-2 broad category nouns, each of 1-2 words.
 - UsedFor: what the object is used for in this context. Verb phrases without "to".
 - AtLocation: where the object is typically found, kept or used in this context.
 - MadeOf: materials or substances the object is typically made of.
@@ -146,7 +154,7 @@ Each item must be a short phrase stating something generally true of this kind o
 2. **Specificity:** each item must be specific to this entity in this context. Never output items that would fit any object, such as: {', '.join(GENERIC_TERMS)}.
 3. **No echo:** items must not repeat the entity's name.
 4. **Variety:** when two contexts are generated, their context-dependent lists (IsA, UsedFor, AtLocation, PartOf, HasProperty) must differ in content, exploring a different angle of the object. 
-5. **Format:** every relation field has 0-4 items, with no duplicates inside a list.
+5. **Format:** IsA has 0-2 items; every other relation field has 0-4 items. No duplicates inside a list.
 
 ### OUTPUT SCHEMA (strict JSON list, no text before or after, no markdown fences)
 [

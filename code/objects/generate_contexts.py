@@ -46,7 +46,6 @@ sys.path.insert(0, str(ROOT / "code"))
 from objects.prompts import (EXCLUDED_ENTITIES, RELATION_FIELDS, SYSTEM_PROMPT,
                                    build_messages, check_contexts, parse_output)
 
-EDEN_BASE_URL = "https://api.edenai.run/v3/llm"
 API_KEY_ENV = "EDENAI_API_KEY"
 PROMPT_VERSION = hashlib.sha256(SYSTEM_PROMPT.encode("utf-8")).hexdigest()[:12]
 RETRYABLE = (RateLimitError, APIConnectionError, APITimeoutError, InternalServerError)
@@ -54,9 +53,10 @@ RETRYABLE = (RateLimitError, APIConnectionError, APITimeoutError, InternalServer
 log = logging.getLogger("generate_contexts")
 
 load_dotenv(ROOT / ".env")  # EDENAI_API_KEY is loaded from the repository root.
+EDEN_BASE_URL = os.getenv("EDENAI_BASE_URL") or "https://api.edenai.run/v3"
 
 TEMPERATURE = 0.7
-SEED = 42  # set to None if the provider rejects the `seed` parameter
+#SEED = 42  # set to None if the provider rejects the `seed` parameter
 MAX_TOKENS = 2048
 CONCURRENCY = 5
 MAX_ATTEMPTS = 5
@@ -82,8 +82,8 @@ def make_caller(client, args):
     async def call(messages):
         kwargs = dict(model=args.model, messages=messages,
                       temperature=TEMPERATURE, max_tokens=MAX_TOKENS)
-        if SEED is not None:
-            kwargs["seed"] = SEED
+        #if SEED is not None:
+            #kwargs["seed"] = SEED
         return await client.chat.completions.create(**kwargs)
     return call
 
@@ -96,7 +96,7 @@ async def process_entity(entity, call, sem, args, out_f, stats):
             "base_url": EDEN_BASE_URL,
             "model_requested": args.model,
             "temperature": TEMPERATURE,
-            "seed": SEED,
+            #"seed": SEED,
             "prompt_version": PROMPT_VERSION,
         }
         t0 = time.time()
