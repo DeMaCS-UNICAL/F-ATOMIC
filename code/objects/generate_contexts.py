@@ -43,7 +43,7 @@ from tenacity import (before_sleep_log, retry, retry_if_exception_type,
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "code"))
 
-from objects.prompts import (EXCLUDED_ENTITIES, RELATION_FIELDS, SYSTEM_PROMPT,
+from objects.generation_prompt import (EXCLUDED_ENTITIES, RELATION_FIELDS, SYSTEM_PROMPT,
                                    build_messages, check_contexts, parse_output)
 
 API_KEY_ENV = "EDENAI_API_KEY"
