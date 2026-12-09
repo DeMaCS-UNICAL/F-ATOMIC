@@ -1,8 +1,3 @@
-"""
-    messages = build_messages("crowbar")
-    ctxs = parse_output(raw_text)          # list of validated ObjectContext
-    problems = check_contexts(ctxs)        # content checks (empty list = ok)
-"""
 import json
 from typing import List, Literal
 from core.logger import log

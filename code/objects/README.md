@@ -99,7 +99,7 @@ JUDGE_3_MODEL=provider/model
 USE_SINGLE_JUDGE_PROVIDER=false
 ```
 
-Without the panel variables, the judges default to the direct OpenAI, Anthropic, and Gemini APIs. These variables are shared with the Events judges. `JUDGE_SEMAPHORE` limits concurrent calls per provider, so with this panel it is the limit for all three judges together. Calls use temperature 0.7 and at most 2048 tokens.
+Without the panel variables, the judges default to the direct OpenAI, Anthropic, and Gemini APIs. These variables are shared with the Events judges. `JUDGE_SEMAPHORE` limits concurrent calls per provider, so with this panel it is the limit for all three judges together. Calls use temperature 0.2 and at most 2048 tokens.
 
 ```bash
 poetry run python code/objects/run_judges.py \

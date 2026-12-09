@@ -57,7 +57,7 @@ class MultiJudgeSystem:
             }
             system, user = (m["content"] for m in build_messages(entity.replace("_", " "), json.dumps(compact)))
             try:
-                response = await self.gen.generate(provider, model, user, system_prompt=system)
+                response = await self.gen.generate(provider, model, user, system_prompt=system, temperature=0.2)
             except InvalidLLMResponse as exc:
                 log.warning("Judge %s/%s returned an invalid API response (no retry): %s", provider, model, exc)
                 return dict(detail, vote="error", score=0, reason=f"response_error: {exc}")
