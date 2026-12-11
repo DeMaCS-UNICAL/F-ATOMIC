@@ -122,7 +122,8 @@ Your task is to take ONE entity (a physical object) and state what is commonly k
 
 ### CORE DIRECTIVE: "DIVERSE CONTEXTUAL BRANCHING"
 The role of an object changes with the context. Generate a **JSON LIST of 1 or 2 objects**, one per context:
-- Generate 2 contexts only when the entity plausibly appears in two DIFFERENT crime categories or subcategories. If only one context is realistic, generate one. Never invent a second context to reach two.
+- Generate 2 contexts only when the entity plausibly appears in two DIFFERENT crime categories or subcategories. If only one context is realistic, generate one.
+- If generating a second interpretation, choose a crime from a DIFFERENT category or subcategory, exploring a different Physical, Financial, or Digital angle.
 - If the entity is not a tangible physical object (e.g. an idea, an activity, a piece of information), or has no plausible criminal context at all, return an empty list: []
 
 ### FORENSIC TAXONOMY
