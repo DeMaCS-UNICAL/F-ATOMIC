@@ -1,0 +1,37 @@
+{
+  "stats": {
+    "contexts read": 997,
+    "entities with empty list": 124,
+    "entities skipped: parse_error": 1,
+    "contexts kept": 996
+  },
+  "removed_contexts": {
+    "unmapped subcategory: Threat": 1
+  },
+  "removed_items": {
+    "AtLocation: generic term": 39,
+    "IsA: generic term": 27,
+    "HasA: repeats the entity name": 22,
+    "AtLocation: repeats the entity name": 16,
+    "PartOf: repeats the entity name": 3,
+    "PartOf: generic term": 2,
+    "UsedFor: repeats the entity name": 6,
+    "MadeOf: repeats the entity name": 10,
+    "IsA: repeats the entity name": 1
+  },
+  "remapped_labels": {
+    "Organized Crimes / Bribery -> Financial Crimes / Bribery": 2,
+    "Kidnapping / Kidnapping -> Violent Crimes / Kidnapping": 2,
+    "Property Crimes / Robbery -> Violent Crimes / Robbery": 4,
+    "Fraud / Fraud -> Financial Crimes / Fraud": 1,
+    "Financial Crimes / Identity Theft -> Cyber Crimes / Identity Theft": 1,
+    "Sexual Offense / Sexual Offense -> Violent Crimes / Sexual Offense": 1,
+    "Organized Crimes / Money Laundering -> Financial Crimes / Money Laundering": 7,
+    "Organized Crimes / Kidnapping -> Violent Crimes / Kidnapping": 2,
+    "Financial Crimes / Theft -> Property Crimes / Theft": 1,
+    "Financial Crimes / Extortion -> Violent Crimes / Robbery": 1,
+    "Property Crimes / Money Laundering -> Financial Crimes / Money Laundering": 1,
+    "Drug Trafficking / Drug Trafficking -> Organized Crimes / Drug Trafficking": 1,
+    "Cyber Crimes / Fraud -> Financial Crimes / Fraud": 1
+  }
+}

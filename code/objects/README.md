@@ -6,7 +6,7 @@ This folder generates, cleans, and judges forensic contexts for physical entitie
 generate_contexts.py → clean.py → run_judges.py
 ```
 
-Both generation and judging call models through Eden AI.
+Generation calls models through Eden AI. Judging uses the shared provider configuration. The panel example below routes all three judges through Eden AI.
 
 ## `generation_prompt.py`
 
@@ -24,21 +24,21 @@ Queries Eden AI for the selected entities using its existing standalone OpenAI-c
 
 - **Input:** A CSV containing `entity` and `physical` columns. Rows labelled `yes` or `maybe` are eligible.
 - **Output:** A JSONL call log/checkpoint and a CSV with one row per entity/context.
-- **Resume:** Skips entities whose last JSONL record is `ok`; unsuccessful entities can be retried on a later run.
-- **Metadata:** Records raw response, parsed contexts, problems, token usage, model identifiers, timestamp, and latency.
+- **Resume** uses the last JSONL record for each entity. Records marked `ok` are skipped even after a prompt or model change. Use a new `--out` prefix to regenerate with a new prompt or model.
+- **Metadata** includes the raw response, parsed contexts, problems, token usage, model identifiers, prompt version, timestamp, and latency.
 - **Parameters:** Temperature 0.7, no seed, maximum 2048 tokens, concurrency 5, and application retry setting `MAX_ATTEMPTS=5`.
 
 The command reads `EDENAI_API_KEY` and `EDENAI_BASE_URL` (default `https://api.edenai.run/v3`) from the environment or root `.env`. It uses its own client and retry logic, not the shared LLM facade.
 
 ### Usage
 
-List models and select an ID in the `provider/model` format:
+List models and select an ID reported by Eden AI.
 
 ```bash
 poetry run python code/objects/generate_contexts.py --list-models deepseek
 ```
 
-Generate contexts for a pilot batch from the supplied classification table:
+The following command generates contexts for a pilot batch from the supplied classification table.
 
 ```bash
 poetry run python code/objects/generate_contexts.py \
@@ -47,7 +47,7 @@ poetry run python code/objects/generate_contexts.py \
   --model YOUR_PROVIDER/YOUR_MODEL --limit 20
 ```
 
-Relative `--input` and `--out` paths resolve against the working directory. The example writes `generated_contexts.jsonl` and `generated_contexts.csv`. Those generated outputs are not supplied; the current artifacts describe extraction and classification.
+Relative `--input` and `--out` paths resolve against the working directory. The example writes `generated_contexts.jsonl` and `generated_contexts.csv`. `--limit 20` caps the number of eligible pending entities. Omit `--limit` to process all pending entities.
 
 ## `clean.py`
 
@@ -81,14 +81,14 @@ Sends one entity/context to three judges in parallel.
 
 Judges every row of the cleaned CSV.
 
-- **Output:** `--output` holds the approved rows; `--judgement_log` holds every vote, score, and reason.
-- **No resume:** Each run judges all rows again. Use a new judgment log for each run.
+- **Output** includes the approved rows in `--output` and each judge's provider, model, vote, score, and reason in `--judgement_log`.
+- **Reruns** evaluate all rows again and append to an existing judgment log. Use a new log path for each run.
 
 ### Judge configuration
 
-Set `EDENAI_API_KEY` and all six panel variables in the root `.env`, using Eden AI model IDs:
+Set `EDENAI_API_KEY` in the root `.env` and use the panel settings below with your Eden AI model IDs.
 
-```
+```dotenv
 EDENAI_BASE_URL=https://api.edenai.run/v3
 JUDGE_1_PROVIDER=edenai
 JUDGE_1_MODEL=provider/model
@@ -99,7 +99,7 @@ JUDGE_3_MODEL=provider/model
 USE_SINGLE_JUDGE_PROVIDER=false
 ```
 
-Without the panel variables, the judges default to the direct OpenAI, Anthropic, and Gemini APIs. These variables are shared with the Events judges. `JUDGE_SEMAPHORE` limits concurrent calls per provider, so with this panel it is the limit for all three judges together. Calls use temperature 0.2 and at most 2048 tokens.
+The default panel uses the direct OpenAI, Anthropic, and Gemini APIs. Panel settings are shared with the Events judges. `--workers` controls how many contexts are evaluated concurrently. `JUDGE_SEMAPHORE` limits concurrent calls per provider, so the three Eden AI judges share one limit. Calls use temperature 0.2 and at most 2048 tokens.
 
 ```bash
 poetry run python code/objects/run_judges.py \
@@ -108,3 +108,5 @@ poetry run python code/objects/run_judges.py \
   --judgement_log experiments/objects/results/tribunal_judgments.csv \
   --workers 3
 ```
+
+To analyze this example run, open the [Objects tribunal notebook](../../analysis/objects/analyze_tribunal_judgments.ipynb) and set `JUDGE_LOG` to `experiments/objects/results/tribunal_judgments.csv`.

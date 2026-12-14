@@ -11,16 +11,20 @@
 - **Optional parameters:** `OPENAI_REASONING_EFFORT` and `GEMINI_THINKING_LEVEL` are omitted when empty; configure them for an appropriate model.
 - **Logs:** Shared pipeline output goes to `logs/pipeline.log` at the repository root.
 
-The Objects command currently reads `EDENAI_API_KEY` independently from the same root `.env`, retaining its existing standalone endpoint and generation parameters.
+The Objects generation command reads `EDENAI_API_KEY` and `EDENAI_BASE_URL` independently from the same root `.env`. Set `EDENAI_BASE_URL=https://api.edenai.run/v3` when using Eden AI for Objects generation or the judge panel.
 
-## Events Settings
+## Judge Panel Settings
 
-The default panel uses OpenAI, Anthropic, and Gemini with their configured model names. Two alternatives are available:
+The Events and Objects tribunals share the panel settings. The default panel uses OpenAI, Anthropic, and Gemini with their configured model names. It can also be configured in either of these ways.
 
 - Set `USE_SINGLE_JUDGE_PROVIDER=true` to repeat `SINGLE_JUDGE_PROVIDER` and `SINGLE_JUDGE_MODEL` for all three slots.
 - Configure all three `JUDGE_1_PROVIDER`/`JUDGE_1_MODEL` through `JUDGE_3_PROVIDER`/`JUDGE_3_MODEL` pairs. Partial panels and combinations with single-provider mode are rejected.
 
 Provider configuration, local credentials, SDK availability, timeout, and positive `JUDGE_SEMAPHORE` are checked before batch evaluation. Remote authentication and model availability require an actual API request.
+
+See the [Objects judge configuration](../objects/README.md#judge-configuration) for an Eden AI panel example. The Objects CLI takes its output and judgment log paths as arguments.
+
+## Events Settings
 
 `JUDGEMENT_FILE` defaults to `experiments/events/results/tribunal_judgments_new.csv`, separately from the supplied historical log. Input ATOMIC sources remain under `data/atomic_dataset/`; event output defaults are under `experiments/events/results/`.
 

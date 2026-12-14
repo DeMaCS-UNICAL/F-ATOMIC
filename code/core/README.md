@@ -29,4 +29,4 @@ Defaults are OpenRouter/Eden AI 2048 tokens and temperature 0.7, OpenAI 800 toke
 
 Configures tqdm-compatible console output and the shared `logs/pipeline.log` file at the repository root, independently of the working directory.
 
-The [Events tribunal](../events/README.md) uses these modules. 
+The [Events tribunal](../events/README.md) and [Objects tribunal](../objects/README.md#multi_judgepy) use these modules.

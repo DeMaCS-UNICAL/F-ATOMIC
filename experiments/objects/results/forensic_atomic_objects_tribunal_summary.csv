@@ -1,0 +1,12 @@
+,value
+total_contexts,996.0
+approved,977.0
+rejected,19.0
+approval_rate_%,98.09
+agreement_rate_%,93.88
+avg_score_all,88.45
+avg_score_approvers,89.69
+unanimous_approve,933.0
+unanimous_reject,2.0
+split_vote,48.0
+contexts_with_judge_errors,13.0

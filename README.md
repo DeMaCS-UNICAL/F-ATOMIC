@@ -7,7 +7,7 @@ This project constructs and explores a forensic commonsense knowledge graph. It 
 - **Events:** Generation, cleaning, and Multi-Judge validation of forensic interpretations with 16 ATOMIC relations.
 - **Human evaluation:** Comparison between automated judgments and human assessments, including an additional human-filtered dataset.
 - **Model experiments:** Phi-4-mini classification and generation experiments on forensic events.
-- **Objects:** Entity extraction, physical-object classification, and LLM-based generation of object contexts.
+- **Objects** extends the dataset by extracting and classifying entities, then generating, cleaning, and evaluating their forensic contexts.
 - **Symbolic reasoning:** An Answer Set Programming example for criminal plan reconstruction.
 
 ---
@@ -28,7 +28,7 @@ The tribunal-validated event dataset contains **9,175 annotations** across six c
 
 The original human comparison covers **550 form-event judgments**. A subsequent unified evaluation covers **671 distinct events**. The supplied human-filtered dataset contains **9,100 annotations**, excluding 75 events not approved under the joint human score/approval-percentage rule. These are separate evaluation cohorts.
 
-The Objects extraction starts from this 9,100-row dataset. The supplied extraction artifacts contain **1,066 distinct entities** and **3,318 mentions**. These are extraction and classification results; generated object contexts are a separate workflow, whose outputs are not supplied.
+The Objects extraction starts from this 9,100-row dataset and yields **1,066 distinct entities** and **3,318 mentions**. The supplied Objects run generated **997 raw contexts**, evaluated **996** after cleaning, and approved **977** (98.09%). The [Objects results](experiments/objects/results/README.md) include the generated and validated datasets, the judgment log, and the analysis summary.
 
 ---
 
@@ -39,20 +39,20 @@ The Objects extraction starts from this 9,100-row dataset. The supplied extracti
 | [**code/core/**](code/core/README.md) | Shared LLM facade, provider adapters, and logging. |
 | [**code/config/**](code/config/README.md) | Provider credentials, execution settings, and repository paths. |
 | [**code/events/**](code/events/README.md) | Event filtering, prompts, automated validation, tribunal, and ASP example. |
-| [**code/objects/**](code/objects/README.md) | Object prompts, validation, and context-generation command. |
+| [**code/objects/**](code/objects/README.md) | Object prompts, context generation, cleaning, and tribunal evaluation. |
 | [**data/**](data/README.md) | ATOMIC sources, selected event inputs, and reference resources. |
-| [**analysis/**](analysis/README.md) | Event cleaning, automated tribunal analysis, and object extraction notebooks. |
+| [**analysis/**](analysis/README.md) | Event cleaning, object extraction, and tribunal analysis for both workflows. |
 | [**experiments/**](experiments/README.md) | Generated/validated datasets, event model experiments, and Objects results. |
 | [**human_validation/**](human_validation/README.md) | Form creation, human-analysis code, form inputs, and evaluation reports. |
 
-Generated event datasets and tribunal artifacts are stored directly in [`experiments/events/results/`](experiments/events/results/README.md), beside the `phi4_mini/` model results. Objects extraction and generation outputs are stored in [`experiments/objects/results/`](experiments/objects/results/README.md). `data/` contains only source inputs and reference resources.
+Generated event datasets and tribunal artifacts are stored directly in [`experiments/events/results/`](experiments/events/results/README.md), beside the `phi4_mini/` model results. Objects extraction, generation, and evaluation outputs are stored in [`experiments/objects/results/`](experiments/objects/results/README.md). `data/` contains only source inputs and reference resources.
 
 ## Installation
 
 - **Python 3.11–3.13** and **Poetry** for the main environment.
 - **Redis** when using the event state manager.
 - **CUDA GPU** for Phi-4 training and inference; its dependencies use a separate Poetry environment.
-- **spaCy**, `en_core_web_sm`, **NLTK**, and **WordNet** for object extraction; these additional NLP dependencies/resources are not bundled in the main environment.
+- **spaCy**, `en_core_web_sm`, and **NLTK** for object extraction are installed by Poetry. The extraction notebook downloads the **WordNet** corpus.
 
 ```bash
 poetry install --no-root
@@ -89,7 +89,9 @@ Classification and generation notebooks are in [`experiments/events/training/phi
 
 Open [`extract_objects.ipynb`](analysis/objects/extract_objects.ipynb) in a kernel with the required NLP dependencies to extract entities from the human-filtered events and classify their physical senses. The supplied tables are in [`experiments/objects/results/`](experiments/objects/results/README.md).
 
-The [object-generation command](code/objects/README.md) reads the classified entities and generates forensic contexts through Eden AI. Its standalone client, checkpoint behavior, parameters, and application retry settings remain separate from the shared Events client.
+Follow the [Objects workflow](code/objects/README.md) to generate contexts through Eden AI, clean the generated JSONL, and evaluate the cleaned CSV with three judges. The Objects tribunal approves a context when at least two judges approve and the mean score across all three is at least 60.
+
+Open the [Objects tribunal analysis notebook](analysis/objects/analyze_tribunal_judgments.ipynb) to inspect scores, approval and rejection statistics, and agreement, including pairwise Cohen's kappa.
 
 ### 4. Plan Reconstruction
 
